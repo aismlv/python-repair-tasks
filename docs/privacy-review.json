@@ -1,0 +1,1746 @@
+{
+  "schema_version": 1,
+  "reviewed_date": "2026-12-08",
+  "scope": "Exact release-v5 member bytes only; generic rules remain enabled for unexpected matches.",
+  "accepted_findings": [
+    {
+      "member": "release/data/agent-inputs.jsonl",
+      "pattern": "credential_url",
+      "sha256": "92027b66863d1b8f01bd70a9a14c21d2cae41e7cb81134c25f5912d1334f6f73",
+      "reason": "Aggregate JSON view of the same hash-checked public reports/patches/test fixtures reviewed in the per-task archive findings. Schema and values are checked against the archive by preflight."
+    },
+    {
+      "member": "release/data/agent-inputs.jsonl",
+      "pattern": "personal_workspace_path",
+      "sha256": "92027b66863d1b8f01bd70a9a14c21d2cae41e7cb81134c25f5912d1334f6f73",
+      "reason": "Aggregate JSON view of the same hash-checked public reports/patches/test fixtures reviewed in the per-task archive findings. Schema and values are checked against the archive by preflight."
+    },
+    {
+      "member": "release/data/tasks.jsonl",
+      "pattern": "credential_url",
+      "sha256": "1b17e397d9bc221755ce64621e80e6bc94051ee1319936a1b2d1234a639d7073",
+      "reason": "Aggregate JSON view of the same hash-checked public reports/patches/test fixtures reviewed in the per-task archive findings. Schema and values are checked against the archive by preflight."
+    },
+    {
+      "member": "release/data/tasks.jsonl",
+      "pattern": "personal_workspace_path",
+      "sha256": "1b17e397d9bc221755ce64621e80e6bc94051ee1319936a1b2d1234a639d7073",
+      "reason": "Aggregate JSON view of the same hash-checked public reports/patches/test fixtures reviewed in the per-task archive findings. Schema and values are checked against the archive by preflight."
+    },
+    {
+      "member": "evaluator-tasks/jaraco__inflect-218-original/instruction.md",
+      "pattern": "personal_workspace_path",
+      "sha256": "6e95890f7f52f48170caea148ca6b9686f6adebde31d367f68c9a91c51f8f4d1",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/jaraco/inflect/pull/218"
+    },
+    {
+      "member": "evaluator-tasks/mahmoud__boltons-404-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "8136330c2a3c27e7fa6fafb32b4bc6deb8f153461238c0388090786da74b4683",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/mahmoud__boltons-404-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "83ecab09114f4cc5597d627587d50dd96434a5ffba9301342c76f2ab3a81cf25",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/mahmoud__boltons-455-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "1c7058855df76971b2be1139e299cd5f5ced78d882c38ce57e6b4b6e89d8d304",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/mahmoud__boltons-455-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "f782a4bd8050616676f42436862b7b9f1a65f94e24c127ec05bad870805896f8",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/mahmoud__boltons-481-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "54ab809e98bc031d95700c04f2734b0c3dbc8b5edacbe4bde02a5563206caaa2",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/mahmoud__boltons-481-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "a762bb16398bd2c63159c0aa299568987e112f950a5ca7208aa151af0976c278",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/mahmoud__boltons-481-original/tests/test.sh",
+      "pattern": "credential_url",
+      "sha256": "27bb2a48322ccbcff2e101ee49abeb0f40f83ae7956f3950417f76b0de221f99",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/marshmallow-code__marshmallow-3016-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "d895896c7819dbb80e1c0c9cc658601e49a0ae5a8877032e00fa6cb586cc4148",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/marshmallow-code__marshmallow-3016-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d895896c7819dbb80e1c0c9cc658601e49a0ae5a8877032e00fa6cb586cc4148",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/marshmallow-code/marshmallow/pull/3016"
+    },
+    {
+      "member": "evaluator-tasks/marshmallow-code__marshmallow-3016-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "0e1925759def49c296b851d523a78f12913ca542abb4f92242933c5eac720244",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/marshmallow-code__marshmallow-3016-original/tests/p2p.json",
+      "pattern": "personal_workspace_path",
+      "sha256": "0e1925759def49c296b851d523a78f12913ca542abb4f92242933c5eac720244",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/marshmallow-code/marshmallow/pull/3016"
+    },
+    {
+      "member": "evaluator-tasks/pallets__werkzeug-3327-original/tests/test.sh",
+      "pattern": "credential_url",
+      "sha256": "d88ea2d51e9e981b7c59fdd518f0b612ae3f61412463937c744e9738cf688ed0",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1218-original/instruction.md",
+      "pattern": "credential_url",
+      "sha256": "b1fd5c99e65474473beecf5e4a0d6b835661315e61668cdbbaef48a5da6c0850",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1218-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "a02d9469cc82400b109c1f6749d407a7d800c1b8ce404e9dbd53f15793d3cb28",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1218-original/tests/f2p.json",
+      "pattern": "credential_url",
+      "sha256": "d19e70326564f46338e920f5d2b6c15cc4a85db505b734125a92419dd6766907",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1218-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "d4a5ca3858854b9c41fb354170edc29138b3596cfc0835ccade179361691d280",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1218-original/tests/test.sh",
+      "pattern": "credential_url",
+      "sha256": "8bd8e7175abaddf69da4369e401d1605a30ef5c1a6784d2f8d0fa5b6c8a4d540",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1240-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "06372bac6ffa899bbddcde9950bc619dedf4a53278b633a6f80c461ae8f246dc",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1240-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "c0009802a9d9158fdd4bae9060fa0fe358265b61ebafeb6262fb52071bc7a00f",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1297-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "37b336fd08a45b6de35323741618d1eed53bac7c1ae7e2fe96c9967528ae651b",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pypa__packaging-1297-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "10439c4ee51a0a72fefd894f85c6cdb62b90e15790409c5e530476523381767b",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/pytest-dev__pytest-12473-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ac17b64dcbb2450f10bc4de7a93c5af1079c9f346bf672fc18db9d255fc5b320",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/pytest-dev/pytest/pull/12473"
+    },
+    {
+      "member": "evaluator-tasks/pytest-dev__pytest-12473-original/tests/p2p.json",
+      "pattern": "personal_workspace_path",
+      "sha256": "cf190151c92d2a773c34ef54e82931e07d582952c41202d8c4c52808b651fc87",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/pytest-dev/pytest/pull/12473"
+    },
+    {
+      "member": "evaluator-tasks/pytest-dev__pytest-12815-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ed3d2fe476b3055158fa5831449d7ebd4c997624150d8c63c3c432455310d1cd",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/pytest-dev/pytest/pull/12815"
+    },
+    {
+      "member": "evaluator-tasks/pytest-dev__pytest-12815-original/tests/p2p.json",
+      "pattern": "personal_workspace_path",
+      "sha256": "cc9acdafd1e136adec9b30c2352984387b5456f4ab5b043a879a17ea509844f5",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/pytest-dev/pytest/pull/12815"
+    },
+    {
+      "member": "evaluator-tasks/pytest-dev__pytest-13704-original/solution/patch.diff",
+      "pattern": "personal_workspace_path",
+      "sha256": "5cdcc5ae2ad71c9eae9bcfa8df7b76e70668d7daee6c35b26c88b253ce98293c",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/pytest-dev/pytest/pull/13704"
+    },
+    {
+      "member": "evaluator-tasks/pytest-dev__pytest-14120-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "7f7d3f5f97db8be5cda189ab0285560f19d6f4204079eb3d091bd95df9a6cc2b",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/pytest-dev/pytest/pull/14120"
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-123-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d9ef21a7de52a1d61ebb2a002e2a356d876aee3db1f977c7302380a5e78103f6",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-142-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "293b85080884082479ebda6909c8c2a26e4b7444ce77e3309b64ce1d8266a1ce",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-159-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f6b570d216721df9866d4451884d2714c1b9d1eeeacfc11da558085de2b43a9e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-169-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d9c634292939da349ca50e60c4028570f4f455bb9fcf90489149b2c29b2d2da7",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-173-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e8b277510c9d18dbd7e2635393e4985f430e2db3870acfb7a5262510269b2071",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-204-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "069b1ef7924e42df8f14dc1ea6fcffcbcf53d573181232e4d5e22592b6001664",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-206-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "fa29747e3975b71a9cf44025ff0da946275c5733fff7a5de7f785080451b4426",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-230-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "adeb118292256b31034fa0f9a0b7c0b255c409b1909a0713b29ce572f40b37fb",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-240-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "19a3445f1ba76f37af3e80e06026b3882868a3f21921a0b2245a2ed4397905e2",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-250-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "09214cad0fcba5d34259a94ccb89ff9441f7ca448e7b27d96716b6e85b4b4474",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-254-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "98a152e8847748b305ef12da0fe7daa6bb6ab73014daf934edc4ecdf56ba989a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-272-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "bfeb9920bd63e07a9ec5a0ff3a9a17654f4b620c3e625fcee8e00766e5525a65",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-273-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c35f0610a9a57fd87d2897e51dca69b851697b720e4d57aa9ed51e805c7d92c4",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-286-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "85f0ffec24fe66a29a2bc3c19f3a9a9f332425b1320b1dba812de3fe8d3411a9",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-295-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "0a14da9d812d43fa94d352fe71fb6143e90f7d81287788e8acbe096d6a2b39f2",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-297-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "12bd23812850db90d5682455e8ed01dee66a76d58bfeece9e522b418008e07b0",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-318-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "239be4d665ab2cbb57652d1ae043460833354316ec9f9ed5650934ed5cf040ae",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-320-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "cca38f9efb07d675612662a571ef0ff6c056b4a1da4aaa8ddf0a6e94e4913f16",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-328-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "b9e11dd7e1d7782f60a2c0aad832628e461e4a55504c85530482e5b4ef979a52",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-329-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "cc3b078c29df9888794f7bcd6a30171e96752902be48d354a6236b7b495cf49d",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-334-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "43b751762b7e8dcf24648d4226813845d99c346a28b5a3b2e5ba60935a8781a0",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-346-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "9155a0645ca035657ebe0928cd659bedfd3077766fc0f8f5e539957c23a0d198",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-354-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "bb6875eb94ac02b12a60c9f6019c80c33e009f2c3391ba1b8aa4fd4c44e5db66",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-359-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e1ac2d6997cfb61b3433cfdd8d5a9b1a041f087810a2f9343709adae22b01ec8",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-381-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "dceb7b057094f91411889d8b31e096a8a49914722c31a94f7e9b6cb7a578a022",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/python-humanize__humanize-392-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "7e6780712c36f26ef98f9a245d2e05a2b730b8d22cf95dce9972d31f33611886",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-334-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "516f36a2267e2e58ef86ba3bbeb30d5858530de1537c9e82574574e625590428",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-338-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f06a5fb8f76468bbe5059ccf234d6843c6f14d9550c62a8e6c34994cb9ef9a42",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-340-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f9c8c04e142db5a153f1fbff43d529c50088d739d164b7dcfe470ddc8c168d17",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-347-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f5ee8dd908a7da5d7b37f82de89a7b11232c169b3ea1ad4dfab42c29d967b9e3",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-669-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "21b29a9fbe63bb28162afb578bb58277ea381b8d1c90139d1905c9070046a3fe",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-703-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "b9846a54f5a6da2842b3bd15ec17f93c06ba09a91eb047c405eb09719debbfe6",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-721-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1e322f998ab11bc6bee2f8007b8b739ed56ccb41b280722975911946bdcb58db",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-723-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "db5d97f88b1cbdac0c30ac64649037faf39cf883d0d3dc6ec776950de8fbb1ec",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-728-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d18a36236bf4f428f61700c2abc9cc46374488290fed6a8de9fe94af7ebca8de",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-729-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "bb45434d8e3f617cd171839a816de38ad97277ad36410e9cf802bb61da282d06",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-748-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c362ae67f542f360926c24f98b88ce569fa09fb5ec8f02289a309904088bc6ea",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-751-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "0815d814cb008f901cb5124e3312c254ec77a9633e241b1a5c059556d03e613a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-754-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "bdca2c0d58b6ff90910f06b03be86a7d320054d7f2394ce67cacb377bfaec2c7",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-756-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "b3bd7f0ad1812dfd4501c86c03adfc36080a0c022b12e0506b352efe9a492069",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-760-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "53d606130a765bbdf2dd3df7893b1c5dd073f6d34a93859e030398788dab8358",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-763-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "be79e292c4c0c74e420d4b8d543faad05a5d35db8b86ed72a21e5c0eee107a6c",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-765-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "56c014c3f7aa9d47d8d53434b7677c94a51c2c22c256df5a3d4303060ff07bcd",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-778-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d7b885d81f244f30ed7e34fdb1909d05cc6bb34228f248dcbecce34f8ce09e6d",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-780-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ef9308a5c9592467f5ed6c31eb366615d547ec058aac5af7ea92919c3408453a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-785-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "4495c686c1a2ef95b146757cf1098593de2eb8d944979606ce011d209fbf0aa3",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-787-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "a22b18316624280d466697a4b955468432f8c61eac2de78e70df3847d98cf6e4",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-792-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "b92975d749ca05b1da7214934b8a17603a99bec45b0df8a4798c746e2714e318",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-794-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "17dc0dd68e1d9d417b8503a2d221c570f65b97a7fcb908caebfe56b016148f9e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-795-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "298b28fe2d1f806c6ebe449e2a9682e23e2106c29ecfe0758d7ac1dc9aa903fa",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-798-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "0f124f6fd29f7503bfadef77ba8c1952eb84924ea56efc806b0034f84c5485b4",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-802-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c9d909cb1903326eff7a21c8cdcb23bf028d7fd92449300eb6561dbd6e4075b8",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-803-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "8921adacdef45fbd011239510417f4db12a7daa291b6bf77f4faed93f2eff4f9",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-804-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1e0570aa04b9fd13168729d487382c4e9dcfa7096cda0308447b95a372369214",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-805-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "68beb191bddfab2847d23571efbc1f27ebb9c912bb339ba994dd0eb164d33b96",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-806-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "038152aaf0f666265c31f1437426a31084035876ac3dd27c776530568df00796",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-821-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1819d9976c0337079d551103d2c67a2af6d078f967e3830a3a9f90682f7d6e84",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-855-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "8920615f376137e7950ac7e4c3744d34c7608144496dc5c62b7db0eb96db9577",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-866-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "eddc4eead5a4084a553119b4c8ad2d26429d8db69b01b77f7e6ca2e48beacbd8",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-868-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "2dacf9f4040089917384ac1d89ddc34dce6642434f2821b9e947c6550e2df273",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-871-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ba809455048b85fd21fb4beba2d51b2cf4314751aa4060c5035675a585900488",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-877-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "19efb5db778f032ce9d0a1b8e40ec7ea6d3dcd4fb3d56f0c6c2ac5dd965e71ff",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-878-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ddf7f8ccbef9e4e981db8c6719a2601e2e3fcfb314b299d7cde42dd9347a03fb",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-880-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d14277d11ea77d4decd9b5f1ce3bb5120e6526fda203c20e8c59015359a346af",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-889-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "add13aab2cbdb4919dabfa076751c54681d629a57e7a84ee311c649156c90b5d",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-898-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1d5cdbe379f0e568a72198ae2228081d4bbdc4c1b7561b8f366b114e8cdd2dbf",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-899-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "db5901c4469ab7c987f5ba18c526d54faea2e74795f0548d4d0f0e5d0f46a8fa",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__filelock-900-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "79832592bdc4af11f7dc3e9e492103f9f3bdd0eb288009adcd0b4358e96993f3",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-200-original/solution/patch.diff",
+      "pattern": "personal_workspace_path",
+      "sha256": "d3ce0d49e2bbf002c7c891fc455fb9b2565e176169b58bee79ee1bd9b8181283",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/200"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-200-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d47d0a058feeb44accb395b8e3de7c74ba6cd92cea5811c2a72936e1cc950374",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-200-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "258cf3b57e616782bd291456a2627535f44cc1c909963e77b306f9bb76eb233b",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/200"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-201-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ce15a205aec762b1c2d7d8988c8cfb16e319b8b9d1fd1798ffe760582c9d0e56",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-212-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "802ed65d762ed29db9dd10c8ce41c82339e017de1a94a011f4f6c30339938dae",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-232-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "a5b2af64ebe91e0dc365e6ed4a9c4bfddf5475781edc901544802964cbce239e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-277-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "5847c9c17725ba1cb7632186ef5d8a9b63f87675b85d0a2fd293288d0bcff2cc",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-299-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "8c808147eaa2ddc4929d45cd4acd5d589a5eb1affebb5c89b98c3937f5fd9399",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-369-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "7d31681184ee2ca3386169d4185bf7b9bd969625c3894926fdd01efdcdd44575",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-370-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "614a716884c796ccbfa749522afa76caef94d0c73c62d97e4836ca0cefaeb79c",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-375-original/solution/patch.diff",
+      "pattern": "personal_workspace_path",
+      "sha256": "0ad1cb14d48929395d58901c53392a59494d37fb515342be60d82daa2c06c988",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/375"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-375-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "25b127919edb3e03687126bf8ecd8261224ace2abceb1e63d0d0d90426465787",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-424-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "6bedb1c4048131c0661edfeff49331ea84f4304f1304cf51f477924f592dbd33",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-425-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "726b66795789c80fe536f50b803183596f910af0a8679378f10cf3314939703a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-426-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "da236e5d1fe3d845309e15c388f4f945838652aab6f6d7c36627af1b18748549",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-427-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "431ad259d79089f607d8a0f476be716f38a00ff09b509eafd36f315efc6239c9",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-428-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ddecc23907e26b4b6bff498e672109e94c28ed656df97dc73400728e5a374073",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-429-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "9e68951a89f5faa6e97a22b1d0626fbdf375ec37c8c4c3798e8d190c5bb5a497",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-430-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "16290c6977dd190932c1de5f82812948f1601ff98003c7687019f21425168055",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-432-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "94dd5461a2fc9e69a4fc0e3d3120c881cef2b21b8b98a92c62faf9dcdcbd1488",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-440-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "2008add44fcd7e50a04f8a677c92e22a687534e2ccadff49a12300211511d3db",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-443-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1bb923f6fb2c331dcaf928ca4624773f2b84e1a2d97f3aef799ca64cb1298874",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-452-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "7a1d34c83d9591fc39dcab0c127404dddebf0c238daf33b20d76763e296ef26e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-453-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "6786a31bf86f8f5874ab3f947792cf9671123c4bd5fb2f691015b4460cead1ab",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-469-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "7d97db546b202d25c072c118d7ee58c63b9b0c80a67707ffc66548547c29dc62",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-473-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f613460a341d67edf4278ee9b93aaaafb193df8810f7ffaa074f066b4edd6498",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-488-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "0eca49f97dffb69b949007ea6e9eda1bb458ad2fc28049e6304eda4078b23900",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-490-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d3cb668439691d0627cc62bdad8ea82ef7c86c140f2e9a6c45e4623d6ea1bb7f",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-490-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "914256700ba5a16327620aed16ea3703e2ea3fb4fb4ed14690504e2774a502ed",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/490"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-491-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "01209f7568f052a352a1d9c88f3321055d7d2ee15f37a0262c1fb3c1ce87d03e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-491-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "239beb0bb1a1844150ebc6370b822dd84875c77eb981eb2f2de74cb24a57d1a7",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/491"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-507-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "86f7f8a353f8f0618ecc120a12ea7996ecd8fb69fecefd3385468ed1c0613dd8",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-519-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "65eb819ff3d58c5666cfb61a51edc73a926d394785fcd30ee646535000fefb4e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-520-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "57cc936284760c4869c773b1fae64c0626a252c289c0eb38847d1b3ad9efe0f3",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-523-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c47f6333ff4e6fe6fcda3ca4a6f8cf9c321bceddd5bdde240f5ad24d9b02f507",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-524-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "401fb6a54ee89594b2a0f0e477498bf62f59441af94c2d90f84c48140dccd3a2",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-531-original/instruction.md",
+      "pattern": "personal_workspace_path",
+      "sha256": "4bc78fe5160b8837c01fa8e8f25198864693f52d747ff117e5385cf22cdc368b",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/531"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-531-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "203dc0f7e70ae0cef392503abfe74e19ddd184971b512ae38c530ce27e0b41a0",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-532-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "319682d6edc341a3acc39d0d1dde5024641cf1e0d79ca87318d615b7344fa6d3",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-534-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d9b7350d8b4c8adb4b3b5e1a8bad5e898c54073f7d9842179dac529792c2fa56",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-535-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f8f3bec6bbb76d6b553512086176588adbb0e3fb608702dceb75fc9ece4d2aa6",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-537-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "9636e2150b81f1bcb5830b8b2d09d20002fabc3b98e979574f066ce27cdfb165",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-538-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "0961cf06f55a8ffbaa5b023cd63037a7845acf487bd06643a36c9c472766fdb1",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-540-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "dfe15fff1f490e9f0a26a423328b284802779d639f62755341ea909b5d2992db",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-540-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "d133c36b2f5ee6d532414eb356db823a63d8444d9e637ecbf8d1b99a937ce3d6",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/540"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-542-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1b4068a946eba3c86e4c7ba7caabf98c08c109dbbe1880fadefca1324ced1426",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-543-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "84d9c2b6f99b7d789288525e30a763a97703ca7308bc7fab1ff8691e1b3793c5",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-544-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "894c6c462a7b191aff99f51b9197332b86a28a982c441f0bfbc3cdedc73e62a5",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-545-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "5b9ef6b4360ea4ccd22f7326849879def60ca4dff3de7b2e0d0f2913c777ad75",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-546-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "22fe87a4044ecc2e92be34c2abf3078f5a3c6e18143566ff1a7896aeac69073b",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-547-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "a9f32418fd044b89374e5b4e19ce56826a0a2eed39f2bdaeb03b95de9505dc07",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-550-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f2d41ffc2422946403d51ad5e197f7bfe1eac6268527bf65afd570c84da0bb02",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-554-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ac3a6ad7e96ea6da79698f5e7f522de96f85b727d5fe0cc2126d9c6a5c1ecbc3",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-554-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "89cb2123b5d5071889fc82250655b27b61dd127f6191dcb7f41157171a6637b3",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/554"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-560-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "3b0163e61301280575feb979edd377608bfa54ae6f436e2c9043d6b4fd3d2628",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-561-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "4c174471804f344cc938bd52321db79ea6255ce0db95a461d5712571719382d3",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-562-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "eac2e480876be9c4616a831332a67a91859ca5958759abfdcb687366809a5550",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-563-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "a314bb747716d06a4aff70f990845342eeae5978ff2ca1ee4b8d060372627702",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-564-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "0df968454321fd5bbe1eba7e2a4265afe3f2de4c0a1f9e7a83a2e7dec59c3fd3",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-565-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e030c6c4653c552e716df81bf66708d85a9728bdf5753f5d1dc52732525840ba",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-566-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "2c2c5d724bdc57285996b3bda3c78ae034103bd43c586e168e7cf0d25f34b9db",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-567-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "cfa77ba126183bb54407a9f5f8a79eaa27f4d7838eeb404f193e114aedd1409d",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-567-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "27a7423c2eda4681686a47e226ffbbf004306af6ecee183bc6e0a404852f1e12",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/567"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-568-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "55eaf1bcf91ab8dcf1c06f8df2ec992951fed07af84ff2bf38a821a20d9dc1f2",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-569-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "582b314111e89acc593f6308f2c41ba6fb88780981f0fd02895cf235a4c2b3a6",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-571-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "20bdceb0dd124a13dc6a30f02ab049b73000fa1150116744b07a5370716afe59",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-572-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f004fe8147bf358c50742d1454c65f704d0519b4b556a3ed38dbbe935db657af",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-573-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "244f6d7646346d677ccb8cd05567916b2772e7c517896b90464aaf8c8692ba71",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-574-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "fab71f1fb3eacf60069eb1c2e3601f205b64dd8f86af2b7db43b70baf4cd1154",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-575-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "dd473ba30ca81b06648a9d2fe32a804007dcc9dc9bf676499f7128f5db1b5a21",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-576-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "72031d0c4614252cfee7291731349deac409604ee861d5cdc71db16228b271ce",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-578-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "8482d5a437bb8c8274c48b38c0d078de23c93263c03e1b59d3523ccf1d78d3b4",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-580-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "036ce7603ba8ec24d323d52170532dacd1ae731cb303ab04be4545c3d4cab119",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-581-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f1332beb80d0797ca1f087d8cd87dbecd2eb33180f04b0a66e89191b46332ffc",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-582-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "275786000422d334f766b3715d997b3ede23a43b081a841260f446e934f14fdd",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-583-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "efa8084d7b2aaa287ea049fb6bd827d7f74639bf3fa092cc27714a7fc2f75419",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-585-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "7462ab586b1de3899bffca70ea00712b3d47d6b04c18ca23436ddc4e5b93111f",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-586-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "cf2c4af0fdc568823f64cfc4314f60577e13738164d5757dda132ec912c9f5f4",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-587-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "21d463ebdb4a72ae23c143ff1f03b15d96a1abbf9b2785015e1b7c39878d329c",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-588-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f68c42eee9ead000615e0c6929d2a8cc59c1d5d209af14a5127dcf88fe90652b",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-589-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "9e6f663347eaa95c036b78bd51b993f7d86eb57f8b672daa0f7957db25a0f5b9",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-589-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "091db6c2d338e9d802b88f139a18e60d20bc05d49d668149d8876a525fe17e68",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/589"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-602-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ed936bd7854482d0132a7c0839f0a48676fd4d7e774f089512280928c65a6d3a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-604-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "dad9248c44db05400cb2a824b7a75b67027352c7ec7fadef99f682fdcac9982a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-607-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "89822da7795f31030f23eb0d0c79863c66f8f937d791b503717e8b428bd635af",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-610-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "da9123a51fe84e140f7ae8fcb8fcad6b8beb97ab323b4fa15059cd42c73965d1",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-611-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "014eb9b799982b904c8478c24a1a08c3fde00b8bad9c2e0b2859543145203c8d",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-612-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "57c1e8b356f0ad856c2ade86cee421bfa0af1f2383c6d6770a53f2bce2fc8bb1",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-612-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "a839f90441ae6c1657d70e533153bb222e4c0e844f159390a78ad6fedfcb36eb",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/612"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-614-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c5144b7edcb017360fd04b687774101d2aa63d3698d2307915e6623184af4b8b",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-618-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "db09c0420272c212c7304b5be957a9d3d1456abd95a6cb1c63d0072ff7feeed7",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-619-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "4237a1a2d6610da65ae44159acb32aef00a3ae6feb1e33f36096455766fe4ef9",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-624-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "fb33ea5d15d82b81a9fc6e7bd29b5fc4d85692be647b01ad8ca3dcf914c8672a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-625-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c628ccdf14ff120aba4ebe6a81d12555456e8a24beab31eae79c14232d9e5621",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-627-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1fcfda925fe9b60ec1c8f5c7ad9e097245a6553e52c86c7852f128104137326a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-632-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "186dc1e54c088e88d7942129a2d9567f120402ae5a24a99b03111796b427941d",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-636-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "4126ad6fca319e08ccf69c62b0af7a2cf20e9be939b533ad1a8ef50cd5cc47c1",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-638-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "6a98ea414f68709c0999fa6ee286f1d63bbe29bb347781fc98de7bb9d3920ad8",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-639-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "6b15fcb7c67749d9f9c2dfef4da6096976fbcc367c84b20e012d37c7dbd1a9f8",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-640-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "3131fd5bdc48a849d8c8faf0f2194a77b42bc6f704a9b036e2492f65144b95b7",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-643-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1ee3e04c229aa2a4ce45db53cd872a48c124f86d3ea30cd2090946167878678e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-647-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "7575efc8c0df2245f78704191393769d59821c96d20d8b6d30a5ab9cb74ec411",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-656-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "7b82e2f0eb0999caddc455d80ec68a2e70281e4584642647e2949cf6a450d1b7",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-661-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "4f91ec26c6d84ced54d7f1245884f2e87d8dfb3cfb38522193da066a61eab775",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-662-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "07aaeeee56f2e55ce3cb974806ce406f9106f729278f2c4aced37dc1cae66bba",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-663-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "64228a5380a534b873d5e29cebc6c096df43607d8f36ac93f8d4431b037002ab",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-664-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "3b51826145951ce9119869430f034efc48361b24987656fb10013dea45369905",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-664-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "575cb87e777734e06e26db5b6b5a1f516e193ddf051693389681f6c14fec4cc8",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/664"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-665-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "5472ed3c0ebcdca61d435a5ce2a9e2513b8b48aa7291dece9dde156381f79480",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-666-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "edaa10ec7d56819cffe46976fa41d7c1204973fac7281ac1d67543706140425a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-666-original/tests/test.sh",
+      "pattern": "personal_workspace_path",
+      "sha256": "3a26a50aec96b232f2428491ecd413ad3c4057e2f6b154790f068910163ec8f1",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/666"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-667-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "b42410c4b01aa7d68add07595e85c9c230fe8790fc8c7c626d40a7f06466f50f",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-668-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d9f8b6a461bcbea25d3e0488be0d3ec43ab5d553f48fa914fd1bae99a4a7b53c",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-669-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "cf282d039b02280af7811846ad3819f3c164bb9f02022901555baea246ab4fc2",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-670-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1eaf5a182a721beb8d063f895dec73b9cd279f0cfa1b8adb362946ace1adfd50",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-672-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "99150d64a7ff57abf9072d967ebe651fc02bef8f17598f4fc8598fa238dc5980",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-676-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "944c43c16d9bd6ba5ef40d114d5058093f0d7419314f709f5e2dfa416ecb90cb",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-677-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f22d3949b38de6cad40545f307e23480b6680144283900e8d4e0e2ceb1b8450c",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-679-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "55a1632c0a7c3a3508a0a0f4692b1e387f4ed1ea7e8067144bbfc6ff6e43fafd",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-686-original/instruction.md",
+      "pattern": "personal_workspace_path",
+      "sha256": "17782c8b0554e94cb6fa2cbd416cecb72dc0d4c320450e274887f86168cf73f1",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/686"
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-686-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "a6368a5755ec96f584f5af8335e13eaf832e16446b80e8d5361c4ac421d01824",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/tox-dev__platformdirs-687-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c61d256a142e75e7b29276939a060817c1688e8a4381b2ea019afe339b314878",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-2860-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "549c4815d94dadc81504cfb2840d6d3e89ae436c9ff319216892d069b89c36b6",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3316-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "621082463bb88fdb604f682453ddc79ec6940bf737075cef08573c5ee20cc8ef",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3402-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "19b89898b31977b2ace93d76b8053f04ea482da8ba6bd68413e8dd44c4dfbb5f",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3428-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "7bd80cac6a46b2dc4414628c4394f045d1f4b670474f9cb5c810cb7ae9090aa9",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3441-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "54fba09e1c7d6054fdb76fa47345f8b43a373ab47d3e9b12d70ccccec7ef7a82",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3456-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "0a15434e1f982799d603984da148eaf487ae51392603ea74fe24771520ffefb7",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3480-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "f85d6276e7f8d67354fb1943cf7eeb79aa42d50b0d204f711d482391abc9e53e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3489-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "5f54fccc4a5cd21d1d8963d620187bd2cc8775365c849b6aceff568d01ad242e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3527-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e690ab2ee95409554d85c5996f784e3131a50389a55fa2980c8ce29fc2d7dc11",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3601-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "9992cc18db2f52f4b78a27ee359b02657752575414cba57d9c1a0bb4786dd76b",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3653-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "a8c6ef296ad2b74202ee735668e428bad5075f468d0be4c93c1d067b3ff326fd",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3655-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e1bcecef2002f66b49d30969ce4bef59b896bf7e0288ee9b9b00cc20ec9f36ee",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3732-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "289219d28639347691dfeb1d53c717f0c0812ea60bd4e62eb4202a046d3486f5",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3736-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e7188dc7ea036da9c23a46cadbf8bdff5a55a226c45292b4dc450fbafebf7934",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3743-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e7cc79d7a89f474e7924849ef76e7d713c2c1a6e5cd9a98c8966046665f0b049",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3780-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "175011167d122f61c4bed0a5c02e6222b8b77270eee353b549257fa19bb207c8",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3780-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "175011167d122f61c4bed0a5c02e6222b8b77270eee353b549257fa19bb207c8",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-3780-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "049ff1455a6ba6a524bcb29d2bdc482d21dd5cb9cdbc64600fc1985702f0680d",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-4952-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "43b4d91340a4d75ac7189c55a06c498f57d031bf73b33efdec6b5503867630b7",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-4960-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "d68a58d6779e2741754edad7a27727669ccef77c34a3bc8785f396a89cd6d28a",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-4967-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c46775e285bc3cfc3fb587108ef64d8e5ba7b764d289be048dd9b5dc905b4686",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5029-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "5d85860e4558627c3b46f218f6894f462ad5122b190be0b2a447992ecca05816",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5031-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "69cb6746e3fe8809863cb55eff7079fe5d3f5d244aaba20e5b1c57e3a1ae859f",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5057-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "36183cce159ed0cef14b17f4166417a9548c51de07338036f037cd7acf5432e6",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5062-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "c4703b1ba4d806db1d0cfd359e3c133d8dbcc4069a4457ba88ad94a56a5e5925",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5079-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ea9b8b937f3434cfd6fe725c78575f537be549d10d55cde6ac7f4204c3ca37f5",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5083-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ad45555feb490057d1ecd0f806baf17c7be64f8cd5fdc1204d36328f05dfaece",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5101-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e46447d38ea414c83d143fcb76a6dd99e7e9403ac991ec301cbf17423b2b3437",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5126-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "0e8cd9de216454241ca38cde2aae99c7686d7066dd18c5125b4e9c2e069a9c4e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5177-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "19d149e3c86b9fe632f1f94e0e938ff2d0fea50f51bd515434979d46dc6bb002",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5209-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "1598ce4407b5e6c66a3acb291a2db534f59ad0d5b9e74d66a31442ce08c8a434",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5212-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "e68f7dec8007b1d2f615f0d96debc95a64824c65a797d45bb4613a51227cbe33",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5223-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "5025640840f028a72f2c75f4e1f42a468f42be7b4728ee7043dc14fe1bd34e08",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5260-original/task.toml",
+      "pattern": "credential_url",
+      "sha256": "08800166189a4cb1e194c22f8f212e4ce7ad36dd55fd645bab83c6fba1333374",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5260-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "08800166189a4cb1e194c22f8f212e4ce7ad36dd55fd645bab83c6fba1333374",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5260-original/tests/p2p.json",
+      "pattern": "credential_url",
+      "sha256": "2d1714765ca9fd8dbdfcc81581ed03c343a10add9c7b632cae7a69018953db0e",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5260-original/tests/test.sh",
+      "pattern": "credential_url",
+      "sha256": "f0de2991c5c26251917dd34c68448095a08ecef9f3b19679601eae5086150257",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5271-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "24d92c47567c6a62de01889de7105aa91952ec4e996a37e6d235bab32d8b993e",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5279-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "ade9bdd73e9ae59ad6ec3ed45c4ad7f51cb06d548f8121ecbfb366e152d06302",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5305-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "88548b76168f333cb6cd1b5c13415af7fcafa49d83c1f45555affe305ff81627",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5310-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "2d2286775174d94c57956388d5e5117afda59544f926ea5142be1192e5c61515",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5330-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "209520336c6038c6a4052fca63e440f1780ae8f87881193f10d31f19408e80d8",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "evaluator-tasks/urllib3__urllib3-5347-original/task.toml",
+      "pattern": "personal_workspace_path",
+      "sha256": "49a7fd48784234b7e4331a84dd1763cae79ab71af32f3a3fff666f44ab76a76b",
+      "reason": "Inert historical parent_metadata identifier in original generated metadata. Preserved for exact tested task hashes; recovery uses the separate /portable recipe inventory and never dereferences this value."
+    },
+    {
+      "member": "provenance/environments/0d7a1b07d1ffc1c1302fba439ecb8397a53568a9caee5c3e81dee0c7cfc3a190/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "ada0bc664c4da8bf523ee4b501868f43bfeed61f7237440f00d1afae45318d9d",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/10b1d30195ea9a3e965c269025dc85a9e02374d16c2f8b07b07b69e4180dc3d8/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "a6afb25d8987cbf9a5dd620719718f109373150b912e13ffbd60ab14099c583e",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/11fb3b29fc015a3e938f34fd9f3214e5fc19cc8baa98acfc7601550dd9f66bdf/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "ece59edbdc43834aa53d8b8768220da8c6913a3dfd5660c5e109fbd8c0fbf009",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/337ccedf27851510c4734b0c0352d5021fb728be438c5900b22ad75b0b43705b/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "fa1d36af74ebe166b157318d0055faaafc4091b663e27eae94331cb16c4f446d",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/3cfb9baa7c1db402a9e22ac5fbe36875fec3c845ba253f42660b0bc46b34b12a/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "6a7d5b95c7856e635eb872f8f9e8f5ffbc1d42ea065d5e67ff07a1a999b6e995",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/5c5600c5c08f6885e9c05a464612d1db73c962416de4f8a4fbbca23e8e982fec/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "67c93a602d9aeee5d9c3a838ae755ab788effb39e03cb51f60dfcb7edc3940c6",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/6789ea1ed97150564c869b0257dc9af13122d0feb75421932b19ba08ede46895/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "c0e5a15f0587c5860e066fa20b5954518cf72b264c77a50c26878990aee6e019",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/8480b9730e60dce40500f0182d8de0d70eb2e79aa01b12dbc20a0971aa62f052/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "cf87d3dcba6d970f9c136acaf322dab4b77b24fb5ba53f495de5f93f41a2b6cb",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/8ae9aad9c9ea7b3377f01e94b59cf7770cb50d1407a0d5b005ae1b80c14b9104/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "0aa8f6bee188c2c32ff157ccfc1c37ac0081f3464d500f5954e2c4822c5cab4c",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/8d427ff352d47ce983b98b0f43a9648d2ae9d1cba6905836e531c489b3345914/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "046d7efb187a53e18cba68f5417c3178fb7cc0bfb05d04056255fe17c8909c40",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/91c677a4ac1d25cd607f653b035e6cb8da9d20b0c446979dcadacae19ad4ee2c/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "a92740eaefa224a0d5ce544e440f9ca1c246d64d95a3c095daec83103e8c21ee",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/9a6db8286621914a2f55bce4da3b4d9a1be5d28c9197c9f397043f3a447e66fc/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "53655ef2fd14a907c22722655ee3d7f2846fbc2fae6ac94090d2a8d6c724e311",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/b3f0c389fbcffbd30b8f7472b39d2a44f823683f57b745b592cb2615c2bc4c4f/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "d30d56f22122a466e34bae68d44cac14d0a55a707e9d89dccd273803618570dc",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/c2e1bac71a76afd0671cdfd3c4f2a675bd7e04d6b0c917b8e41e4c58bade050f/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "6b2ff53f96fc239c933d80dabdb743e5cce74665dc0a58a8878706a651141d8d",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/ddc0b3c4292c99732cd1312c8491cdd1a59c98021e0c68e899584bc8f71dd053/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "cecbe3ae44bde73e3a02c90f57d31558ecdfcd6064e8d12c28eebc534cca08fd",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/environments/eff4643182e11c3161a4049c8cda50ee052752fafca42315ac7286cdd9be7d0c/context/dependencies.lock",
+      "pattern": "personal_workspace_path",
+      "sha256": "d77c27a0615e4885342ae64022ba5c186202b2cac60dc90769609712a6ec8b52",
+      "reason": "Original lockfile generation command comment only. Dependency pins/hashes are unchanged; the historical path is not executed or dereferenced."
+    },
+    {
+      "member": "provenance/jaraco__inflect-218-original/source.json",
+      "pattern": "personal_workspace_path",
+      "sha256": "2f7d307fe4e172dce0451f5b2e4b6f2e5bfc04f0d484a3a555eafc430b3e18a3",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/jaraco/inflect/pull/218"
+    },
+    {
+      "member": "provenance/pypa__packaging-1218-original/source.json",
+      "pattern": "credential_url",
+      "sha256": "7ecc5905585f888a84c01ab6fb44ec2c789ca79f545368275189c49fbfadb2ec",
+      "reason": "Reviewed public upstream URL-parser/validator fixture (or the corresponding packaging issue reproducer), retained in test IDs/test patch or original report. Not a live credential or auth configuration."
+    },
+    {
+      "member": "provenance/tox-dev__platformdirs-531-original/source.json",
+      "pattern": "personal_workspace_path",
+      "sha256": "570953886f7e97470314e8bf2545965f144bcca27b2cfb478a862d58a4dfa14d",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/531"
+    },
+    {
+      "member": "provenance/tox-dev__platformdirs-686-original/source.json",
+      "pattern": "personal_workspace_path",
+      "sha256": "95f69ecb8200e2dbd59c123ee6641c4eaaaf8dc3ce5aa48e0c94e0c7bf32223c",
+      "reason": "Public upstream original report, source/test patch or test ID includes an example filesystem path or published stack trace; preserved as source wording/fixture, not an agent-maintainer host dependency.",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/686"
+    }
+  ],
+  "limits": "Pattern scan and source-context review; no claim of a formal security audit. Inert historical paths are intentionally preserved for provenance and are not a build dependency.",
+  "current_candidate": "dist/release-v15",
+  "update_method": "Only introduction/reference card wording and README checksum changed. Task tables, archive bytes and exact-member accepted privacy findings remain unchanged."
+}

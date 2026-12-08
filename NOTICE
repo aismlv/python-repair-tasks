@@ -1,0 +1,8 @@
+Python Repair Tasks
+Copyright 2026 Adilzhan Ismailov
+
+Mining integration migrated from aismlv/kaggle-gemma-4-developer-agent.
+Uses Hugging Face Repo2RLEnv (original implementation Apache-2.0; distributed package Apache-2.0 AND MIT), pinned at 9d8b155766d85f73da6a0c467aec104c821ac49a.
+Task reports, source patches, tests and source snapshots retain their upstream authorship and applicable source terms. This tooling license does not relicense third-party dataset content.
+
+Exported task content retains its upstream terms. Dataset LICENSE, THIRD_PARTY_NOTICES.md and source-notices.json describe this scope; they do not establish new permissions or replace upstream licenses.

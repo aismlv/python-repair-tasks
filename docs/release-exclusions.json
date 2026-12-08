@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "decided_utc": "2026-12-07",
+  "scope": "Initial community release: strict isolation and exclusion of concrete statement/reference/test mismatches found during disclosed semantic review; general mining policy is unchanged.",
+  "require_strict_isolation": true,
+  "tasks": {
+    "pallets__flask-6096-original": "Excluded from the initial dataset release: functional controls pass, but strict source isolation requires a historical Git tree metadata adjudication. The release requires strict passes without that exception.",
+    "pallets__flask-6133-original": "Excluded from the initial dataset release: functional controls pass, but strict source isolation requires a historical Git tree metadata adjudication. The release requires strict passes without that exception.",
+    "pylint-dev__astroid-2570-original": "Release semantic review: Report only says Post3.3.3; tested attrs annotation-inference behavior is absent.",
+    "python-attrs__cattrs-454-original": "Release semantic review: Report only says Fix regression; no affected behavior or reproduction is supplied for Optional[Any] unstructuring.",
+    "python-attrs__cattrs-473-original": "Release semantic review: Doc rework & Any does not specify runtime-type unstructuring semantics enforced by the tests.",
+    "pygments__pygments-2831-original": "Release semantic review: Update elpi lexer names a component but does not state the new grammar/tokenization behavior required by hidden snippets.",
+    "python-attrs__cattrs-443-original": "Release semantic review: Tweak tagged unions does not specify tag removal/extra-key handling required by the tests.",
+    "python-attrs__cattrs-464-original": "Release semantic review: Optimize linecaching does not specify the generated-code cache deduplication behavior enforced by the new regression.",
+    "python-attrs__cattrs-624-original": "Release semantic review: Report requests Python3.13 testing, while required behavior changes dataclass private-attribute passthrough, also tested on Python3.12.",
+    "python-attrs__cattrs-501-original": "Release semantic review: Improve msgspec coverage does not specify enum/Literal/product-type passthrough behavior enforced by tests.",
+    "lark-parser__lark-1459-original": "Release semantic review: Tiny refactor for PR1451 does not state the changed derivation/ambiguity ordering demanded by tests; linked PR content is absent from the supplied statement.",
+    "pallets__werkzeug-3243-original": "Release semantic review: The reference scientific-notation expansion misplaces a negative sign for small signed floats: str(-1e-5) has left=-1 and exp=-5, so the new small-value branch constructs 0.000-10 rather than a valid negative URL. Signed floats are already supported, and expanding scientific notation is part of the report. The invalid-match test branch also calls bound_map.match() without the intended path, weakening rejection coverage. Static inspection only; no task code was executed.",
+    "pylint-dev__pylint-11294-original": "Release semantic review: The report requests a generic is_module_member helper and refactor for speed. The reference and native F2P test_is_typing_member_is_deprecated additionally require deprecating the old is_typing_member API and emitting a particular DeprecationWarning, which the report never requests. Adding the new helper while retaining the old compatible API would satisfy the stated request but fail this undisclosed requirement."
+  },
+  "evidence_retention": "Preserve original task artifacts, strict failure receipts, current-image adjudications and qualification results locally. Earlier release candidates remain immutable.",
+  "updated_utc": "2026-12-08"
+}

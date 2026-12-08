@@ -1,0 +1,825 @@
+{
+  "observed_utc": "2026-12-06T10:40:45.820752+00:00",
+  "tasks": 1526,
+  "repositories": 36,
+  "pinned_repository_base_pairs": 1235,
+  "method": "Manual review of pinned root notices, packaging declarations, nested ancestor notices and touched-file header/diff signals; static Git reads only.",
+  "conclusion": "Previous distribution-evidence preparation items addressed under chosen approach. Component obligations remain; no unrestricted downstream model license or exhaustive origin audit is claimed.",
+  "limitations": [
+    "Not a legal opinion on every downstream training method, model weight or output.",
+    "Header/diff screening is not an exhaustive provenance audit of every fixture, quotation or newly added file.",
+    "Original-report contribution basis is documented in current_release_resolution, subject to separate agreements and third-party material."
+  ],
+  "repositories_reviewed": [
+    {
+      "repo": "Textualize/textual",
+      "tasks": 1,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve copyright, permission and disclaimer.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/Textualize/textual/blob/38ca1dda9697c8e55ed685240a27bf6e392adebc/LICENSE",
+          "sha256": "94f290a762376dfdb7768e42070618b0abfd2a2799eab1b1c097816c3a39eb57"
+        }
+      ]
+    },
+    {
+      "repo": "adrienverge/yamllint",
+      "tasks": 15,
+      "repository_terms": "GPL-3.0-or-later",
+      "conditions_and_scope": "Copyleft; preserve GPL notices/license and modification provenance; distribute covered source under GPL.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/adrienverge/yamllint/blob/f66855bf2d73357047118de68ce8224297c3ef5a/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "repo": "andialbrecht/sqlparse",
+      "tasks": 13,
+      "repository_terms": "BSD-3-Clause",
+      "conditions_and_scope": "Preserve notices/disclaimer; no endorsement.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/andialbrecht/sqlparse/blob/f80af6a4007f11ada847218df8c29dc859238290/LICENSE",
+          "sha256": "c1938235b80d39e93138eae89edc3af67e18ecbc40d266529fa57b2dce426310"
+        }
+      ]
+    },
+    {
+      "repo": "cpburnz/python-pathspec",
+      "tasks": 2,
+      "repository_terms": "MPL-2.0; partial MIT relicensing at one base",
+      "conditions_and_scope": "Both selected bases still declare MPL. Do not infer a project-wide MIT option from the presence of LICENSE-MIT.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE-MPL-2.0",
+          "url": "https://github.com/cpburnz/python-pathspec/blob/5f14318a9e6fb91ee51d2b8b642b1a170fd49b3b/LICENSE-MPL-2.0",
+          "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+        },
+        {
+          "source_path": "LICENSE-MIT",
+          "url": "https://github.com/cpburnz/python-pathspec/blob/5f14318a9e6fb91ee51d2b8b642b1a170fd49b3b/LICENSE-MIT",
+          "sha256": "d242056285735cde7a0ed4513a50138f67feb6cacc002189f8f8b0ff0c2fb84c"
+        }
+      ]
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "tasks": 4,
+      "repository_terms": "BSD-3-Clause with Apache-2.0 contributions",
+      "conditions_and_scope": "Root notice explicitly makes BSD applicable to all code. Preserve the complete mixed notice and referenced AUTHORS.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/dateutil/dateutil/blob/df91cdd2ed57785b157c0ca0641450d7423170a3/LICENSE",
+          "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+        }
+      ]
+    },
+    {
+      "repo": "executablebooks/markdown-it-py",
+      "tasks": 9,
+      "repository_terms": "MIT, including upstream markdown-it notice",
+      "conditions_and_scope": "Preserve both root license notices and attribution.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/executablebooks/markdown-it-py/blob/df3aadfc3d3f3320bc6247523c3474dec29f938c/LICENSE",
+          "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
+        },
+        {
+          "source_path": "LICENSE.markdown-it",
+          "url": "https://github.com/executablebooks/markdown-it-py/blob/df3aadfc3d3f3320bc6247523c3474dec29f938c/LICENSE.markdown-it",
+          "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+        }
+      ]
+    },
+    {
+      "repo": "jaraco/inflect",
+      "tasks": 22,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Six selected bases have only a package declaration, not a standalone notice. Recover the release-specific full notice/copyright basis before publication.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "pyproject.toml",
+          "url": "https://github.com/jaraco/inflect/blob/262a247d2d99a47a520cdb2d46adb90df88b4326/pyproject.toml",
+          "sha256": "46cee0a04019b24697924aafda2af1325175f441a91eddfc0aa96da091810da2"
+        },
+        {
+          "source_path": "pyproject.toml",
+          "url": "https://github.com/jaraco/inflect/blob/4b10e63076aa60d774e16ab96c8ab816748c93ef/pyproject.toml",
+          "sha256": "5e1a44f08cb491a93ec511ac1a62cb913e04c32704b182176e2871d2a955b284"
+        },
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/jaraco/inflect/blob/726887aaf72c02dd3ef5e65b7a2822c2f7297930/LICENSE",
+          "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+        },
+        {
+          "source_path": "pyproject.toml",
+          "url": "https://github.com/jaraco/inflect/blob/af75127127f5f04a2fef9b227b549af50aa6e4fa/pyproject.toml",
+          "sha256": "edf65cfffa7ad0b41a2af8763300b616aba02fd68e0e5355b230479460207528"
+        },
+        {
+          "source_path": "pyproject.toml",
+          "url": "https://github.com/jaraco/inflect/blob/b5d90924c8b2c5874420727d35f9cb0ab03abb24/pyproject.toml",
+          "sha256": "77c90af984e6886ea8632ef5cce35f09dc64a2abc75b55fb7a869acc01bcb361"
+        }
+      ]
+    },
+    {
+      "repo": "lark-parser/lark",
+      "tasks": 25,
+      "repository_terms": "MIT default; MPL-2.0 standalone generator",
+      "conditions_and_scope": "lark/tools/standalone.py and its generated code have separate MPL terms. One selected task touches that generator.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/lark-parser/lark/blob/eb015d1b5c236b22bf3215fd4a76c891262e1bf8/LICENSE",
+          "sha256": "2eee60f52d4e11357bf89e72b034d050e285e47fda1361e5662fb322ee27d771"
+        }
+      ]
+    },
+    {
+      "repo": "lepture/mistune",
+      "tasks": 39,
+      "repository_terms": "BSD-3-Clause",
+      "conditions_and_scope": "Preserve notices/disclaimer; inspect copied regex attribution as applicable.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/lepture/mistune/blob/fe02f40faf091f86da9ed62c865f31e11da111d7/LICENSE",
+          "sha256": "539013fd8e19f744f8bf0e27a532bbff54cd689ecef7a800f56ae5dc824be870"
+        }
+      ]
+    },
+    {
+      "repo": "mahmoud/boltons",
+      "tasks": 40,
+      "repository_terms": "BSD-2-Clause",
+      "conditions_and_scope": "Preserve copyright, conditions and disclaimer.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/mahmoud/boltons/blob/fe1ce8bcc4df6f76cba8fbcd1559fa774c34b334/LICENSE",
+          "sha256": "c301912653a8d8c99eab6212aa3aea8d164ea249d8ad53c941e0558a0a5ac1e3"
+        }
+      ]
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "tasks": 4,
+      "repository_terms": "MIT plus BSD-3-Clause Django notice",
+      "conditions_and_scope": "Preserve LICENSE and NOTICE; do not flatten the Django attribution into MIT only.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/marshmallow-code/marshmallow/blob/fca9e018932bd7ebb927096bf706978170c45796/LICENSE",
+          "sha256": "906b5d9051e426144cb173ad911667b8ebd05a9c584c2c26c135b32a3ed12001"
+        },
+        {
+          "source_path": "NOTICE",
+          "url": "https://github.com/marshmallow-code/marshmallow/blob/fca9e018932bd7ebb927096bf706978170c45796/NOTICE",
+          "sha256": "136504a775edb2c343eec9cc09b8380d8ef042d0ac6808bfa8e17dfcdd7e531b"
+        }
+      ]
+    },
+    {
+      "repo": "more-itertools/more-itertools",
+      "tasks": 76,
+      "repository_terms": "MIT default; Python recipe attribution",
+      "conditions_and_scope": "Contributions explicitly submitted under MIT. Retain Python-origin recipe notices/terms where applicable.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/more-itertools/more-itertools/blob/fdbd43c569feb4388302ddee0551d18edd39fadc/LICENSE",
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        }
+      ]
+    },
+    {
+      "repo": "pallets/click",
+      "tasks": 90,
+      "repository_terms": "BSD-3-Clause",
+      "conditions_and_scope": "Preserve copyright, conditions and disclaimer; no endorsement.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE.txt",
+          "url": "https://github.com/pallets/click/blob/fed9049f7a07550d560a91b30c5b0b3e17d54981/LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        }
+      ]
+    },
+    {
+      "repo": "pallets/flask",
+      "tasks": 2,
+      "repository_terms": "BSD-3-Clause",
+      "conditions_and_scope": "Preserve copyright, conditions and disclaimer; no endorsement.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE.txt",
+          "url": "https://github.com/pallets/flask/blob/514fc6b3e8402e4c646d5284e97a4f0ab50a7c4b/LICENSE.txt",
+          "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+        }
+      ]
+    },
+    {
+      "repo": "pallets/jinja",
+      "tasks": 13,
+      "repository_terms": "BSD-3-Clause",
+      "conditions_and_scope": "Preserve copyright, conditions and disclaimer; no endorsement.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE.txt",
+          "url": "https://github.com/pallets/jinja/blob/fbc3a696c729d177340cc089531de7e2e5b6f065/LICENSE.txt",
+          "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+        }
+      ]
+    },
+    {
+      "repo": "pallets/werkzeug",
+      "tasks": 53,
+      "repository_terms": "BSD-3-Clause",
+      "conditions_and_scope": "Preserve copyright, conditions and disclaimer; no endorsement.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE.txt",
+          "url": "https://github.com/pallets/werkzeug/blob/fa387288bd2ffccedc632ccdffb0f3f1c0b25ece/LICENSE.txt",
+          "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+        }
+      ]
+    },
+    {
+      "repo": "prompt-toolkit/python-prompt-toolkit",
+      "tasks": 4,
+      "repository_terms": "BSD-3-Clause",
+      "conditions_and_scope": "Preserve copyright, conditions and disclaimer; no endorsement.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/prompt-toolkit/python-prompt-toolkit/blob/d997aab538e434a6ca07d6bee226fd5b0628262f/LICENSE",
+          "sha256": "303574d9bdd85c757d6025017942bf17baeedf2778f62bd7f425d07d880f4c4a"
+        }
+      ]
+    },
+    {
+      "repo": "pygments/pygments",
+      "tasks": 105,
+      "repository_terms": "BSD-2-Clause default; GPL fixtures",
+      "conditions_and_scope": "Selected touched Lua output and DeviceTree fixtures carry GPL-2.0-or-later notices. Apply file-level terms rather than the BSD default.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/pygments/pygments/blob/f64833d9d0443ff2443f8f8a4357c00196734d6c/LICENSE",
+          "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+        }
+      ]
+    },
+    {
+      "repo": "pylint-dev/astroid",
+      "tasks": 170,
+      "repository_terms": "LGPL-2.1-or-later",
+      "conditions_and_scope": "Preserve LGPL and copyright/CONTRIBUTORS notices; covered source modifications retain LGPL terms.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/pylint-dev/astroid/blob/ff7205c1616df44119ef1a598c95b31977ba8620/LICENSE",
+          "sha256": "fea16bda9e734dea0d9c8d9f5b909878ef4171626354329609fffcf3db42cb24"
+        }
+      ]
+    },
+    {
+      "repo": "pylint-dev/pylint",
+      "tasks": 1,
+      "repository_terms": "GPL-2.0-or-later",
+      "conditions_and_scope": "Copyleft; preserve GPL and copyright/CONTRIBUTORS notices and modification provenance.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/pylint-dev/pylint/blob/86808dc60f5a2e4aeb44bc215af99be0de0d9a3e/LICENSE",
+          "sha256": "f97b14080de8b8490d60eb3d620ebc419943e0779466d1dd0d5d6f68fe195dcd"
+        }
+      ]
+    },
+    {
+      "repo": "pypa/packaging",
+      "tasks": 117,
+      "repository_terms": "Apache-2.0 OR BSD-2-Clause; embedded MIT code",
+      "conditions_and_scope": "Explicit dual-license option, not AND. Preserve MIT notice in packaging/licenses/__init__.py; do not remove third-party attribution when choosing BSD.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/pypa/packaging/blob/ffced26d0a30557a0e181dbaca561a0432ddec53/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "source_path": "LICENSE.APACHE",
+          "url": "https://github.com/pypa/packaging/blob/ffced26d0a30557a0e181dbaca561a0432ddec53/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "source_path": "LICENSE.BSD",
+          "url": "https://github.com/pypa/packaging/blob/ffced26d0a30557a0e181dbaca561a0432ddec53/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        }
+      ]
+    },
+    {
+      "repo": "pyparsing/pyparsing",
+      "tasks": 10,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve copyright, permission and disclaimer.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/pyparsing/pyparsing/blob/ecb1b14dbf1ad1b699c081ed63b9746a244ee5fa/LICENSE",
+          "sha256": "a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e"
+        }
+      ]
+    },
+    {
+      "repo": "pytest-dev/pluggy",
+      "tasks": 25,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve copyright, permission and disclaimer.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/pytest-dev/pluggy/blob/f91048bede722a546a0fc7e776231459b90af75b/LICENSE",
+          "sha256": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
+        }
+      ]
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "tasks": 171,
+      "repository_terms": "MIT default; CPython-derived portions",
+      "conditions_and_scope": "Preserve MIT/AUTHORS plus Python-origin notices for copied source; targeted paths include _pytest/pathlib.py and unraisableexception.py.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/pytest-dev/pytest/blob/ff42276a55b99a315c304db882edf0e69de9fae3/LICENSE",
+          "sha256": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b"
+        }
+      ]
+    },
+    {
+      "repo": "python-attrs/attrs",
+      "tasks": 2,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve copyright, permission and disclaimer.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/python-attrs/attrs/blob/6851ab593cd25f3c14393e9355d57d22bec2a074/LICENSE",
+          "sha256": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+        }
+      ]
+    },
+    {
+      "repo": "python-attrs/cattrs",
+      "tasks": 52,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve copyright, permission and disclaimer.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/python-attrs/cattrs/blob/f2e42f3c69dabd48dd1a5b8fb1aad9c1d39c339a/LICENSE",
+          "sha256": "f5fb9d1ede37a88ca47f420c499dca0f4a05bc993e12c77d23520aad291c01bf"
+        }
+      ]
+    },
+    {
+      "repo": "python-humanize/humanize",
+      "tasks": 26,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve notices, including translation attributions where applicable.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENCE",
+          "url": "https://github.com/python-humanize/humanize/blob/fb3322a74bad97cda90e601f64959a649bc33001/LICENCE",
+          "sha256": "8ba6c18112a431400ad3c743f70670079b302545d98884fc2f28a91c383a0380"
+        }
+      ]
+    },
+    {
+      "repo": "python-poetry/tomlkit",
+      "tasks": 26,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve copyright, permission and disclaimer.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/python-poetry/tomlkit/blob/f12ece324fc376d0f863717005ba6acc5f9d8933/LICENSE",
+          "sha256": "f2f9b460ba719da6626add264d3782f275a4ff7aab677beda08b330911e23adb"
+        }
+      ]
+    },
+    {
+      "repo": "python/typing_extensions",
+      "tasks": 1,
+      "repository_terms": "PSF-2.0 license stack",
+      "conditions_and_scope": "Retain full bundled Python license stack and copyright; include change summary for derivative source.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/python/typing_extensions/blob/ff530f50e2e1440e870dfecd2f59a5ae9d2a4244/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ]
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "tasks": 23,
+      "repository_terms": "BSD-2-Clause plus incorporated-software notices",
+      "conditions_and_scope": "Preserve full license at the actual base and relevant AUTHORS; an upstream notice removal does not relicense existing copied code.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE.rst",
+          "url": "https://github.com/sphinx-doc/sphinx/blob/e1bd9cb3863cd1dfeaec9729dc6c842ef0f7a1f7/LICENSE.rst",
+          "sha256": "64c96919bbaf3a13baa0f10e418cc1fc88768ce1b9c07f5b7bf49f0fb23db106"
+        },
+        {
+          "source_path": "LICENSE.rst",
+          "url": "https://github.com/sphinx-doc/sphinx/blob/fdf16bf7b672dd02176be09ea7b28750c4a5cc2f/LICENSE.rst",
+          "sha256": "b8bd9eb4bf4925a0cb788aacd479bb64daa8e00b2830eff75a2173bdcdb3baed"
+        },
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/sphinx-doc/sphinx/blob/db739afaeb6129676504e964ce287fe6becb3471/LICENSE",
+          "sha256": "ff1bda7a7df4aea4723ccf02f678f0724c831a32cadf779b9fb4f12110d5bebb"
+        },
+        {
+          "source_path": "LICENSE.rst",
+          "url": "https://github.com/sphinx-doc/sphinx/blob/abb3ead01a76093f0d48068743c6fce7dc6d57c0/LICENSE.rst",
+          "sha256": "1dd64f50572641a2f248173d7cabd10b968e50d9312fd1b3e69cb4a7a5c60e4e"
+        },
+        {
+          "source_path": "LICENSE.rst",
+          "url": "https://github.com/sphinx-doc/sphinx/blob/c1b618c559e6de70e5198ed6876f5b9fab88face/LICENSE.rst",
+          "sha256": "802b61d8e268d296d5569de4eb4f5852373e51250100bd5a4087040c4d886de2"
+        }
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "tasks": 184,
+      "repository_terms": "BSD-3-Clause default; MIT and third-party BSD portions",
+      "conditions_and_scope": "Preserve SymPy/Diofant/multipledispatch/PyDy and latex2sympy notices where applicable. This is mixed scope, not a guessed AND/OR expression.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/sympy/sympy/blob/ff210462342acdce06138465b34882c191bcafaa/LICENSE",
+          "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
+        }
+      ]
+    },
+    {
+      "repo": "tkem/cachetools",
+      "tasks": 3,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve copyright, permission and disclaimer. Two nonlocal merge licenses were verified separately at exact raw GitHub URLs.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/tkem/cachetools/blob/eba200635273fe45b67e669b84cb45f995b27c24/LICENSE",
+          "sha256": "28c000b52b0ee27138a68ef778227e4057046e86b65f62f1cacb99b0cc49e0d2"
+        }
+      ]
+    },
+    {
+      "repo": "tox-dev/filelock",
+      "tasks": 42,
+      "repository_terms": "MIT or Unlicense depending on exact base",
+      "conditions_and_scope": "Historical bases vary. Use the exact-commit notice, not current HEAD for every record.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/tox-dev/filelock/blob/f71acb14b202e1fd76282ea8cb2de6ce86a18a23/LICENSE",
+          "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
+        },
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/tox-dev/filelock/blob/c64787f2a50d7dbc9882f4ac9401c2a2e57cd8aa/LICENSE",
+          "sha256": "88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd"
+        }
+      ]
+    },
+    {
+      "repo": "tox-dev/platformdirs",
+      "tasks": 108,
+      "repository_terms": "MIT",
+      "conditions_and_scope": "Preserve copyright, permission and disclaimer.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE",
+          "url": "https://github.com/tox-dev/platformdirs/blob/f88693c08b379989e4fb548b3a2c4ecc462dfbfa/LICENSE",
+          "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6"
+        }
+      ]
+    },
+    {
+      "repo": "tqdm/tqdm",
+      "tasks": 10,
+      "repository_terms": "MIT default plus MPL-2.0 contributions",
+      "conditions_and_scope": "MPL applies to listed contributor work across files. Do not label the whole project MIT or MIT OR MPL without scope analysis.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENCE",
+          "url": "https://github.com/tqdm/tqdm/blob/f6a30fab726ab8e794a9db88b4392ce207760937/LICENCE",
+          "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de"
+        },
+        {
+          "source_path": "LICENCE",
+          "url": "https://github.com/tqdm/tqdm/blob/8c175ea97fdf586a10b21def09c27c0218b17bad/LICENCE",
+          "sha256": "dc33252e829015e3b150086fb9b3a40f6ad6fb32c2f4610ce812fa677d35986a"
+        }
+      ]
+    },
+    {
+      "repo": "urllib3/urllib3",
+      "tasks": 38,
+      "repository_terms": "MIT default; Python-origin portions",
+      "conditions_and_scope": "Preserve MIT and applicable CPython-derived source attributions.",
+      "local_execution": "permitted under reviewed repository licenses",
+      "redistribution": "conditional; not blanket-cleared",
+      "pr_description_licensing": "repository contribution-license basis must be documented; not inferred solely from public visibility",
+      "pinned_notice_evidence": [
+        {
+          "source_path": "LICENSE.txt",
+          "url": "https://github.com/urllib3/urllib3/blob/f4c411c09119f7999b29300b306d156992d699e6/LICENSE.txt",
+          "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+        }
+      ]
+    }
+  ],
+  "scoped_copyleft_signals": [
+    {
+      "task_id": "lark-parser__lark-1356-original",
+      "repo": "lark-parser/lark",
+      "base_commit": "44483c91b7651bb6f9672c015c408beb4afdbb72",
+      "path": "lark/tools/standalone.py",
+      "license_signal": "MPL-2.0"
+    },
+    {
+      "task_id": "pygments__pygments-2829-original",
+      "repo": "pygments/pygments",
+      "base_commit": "27649ebbf5a2519725036b48ec99ef7745f100af",
+      "path": "tests/examplefiles/lua/example.lua.output",
+      "license_signal": "GPL-2.0-or-later fixture"
+    },
+    {
+      "task_id": "pygments__pygments-3021-original",
+      "repo": "pygments/pygments",
+      "base_commit": "28ec10c5e154ee27201997feb573a0b065f74082",
+      "path": "tests/examplefiles/devicetree/example.dts",
+      "license_signal": "GPL-2.0-or-later fixture"
+    },
+    {
+      "task_id": "pygments__pygments-3021-original",
+      "repo": "pygments/pygments",
+      "base_commit": "28ec10c5e154ee27201997feb573a0b065f74082",
+      "path": "tests/examplefiles/devicetree/example.dts.output",
+      "license_signal": "GPL-2.0-or-later fixture"
+    },
+    {
+      "task_id": "pygments__pygments-3022-original",
+      "repo": "pygments/pygments",
+      "base_commit": "28ec10c5e154ee27201997feb573a0b065f74082",
+      "path": "tests/examplefiles/devicetree/example.dts",
+      "license_signal": "GPL-2.0-or-later fixture"
+    },
+    {
+      "task_id": "pygments__pygments-3022-original",
+      "repo": "pygments/pygments",
+      "base_commit": "28ec10c5e154ee27201997feb573a0b065f74082",
+      "path": "tests/examplefiles/devicetree/example.dts.output",
+      "license_signal": "GPL-2.0-or-later fixture"
+    },
+    {
+      "task_id": "pygments__pygments-3047-original",
+      "repo": "pygments/pygments",
+      "base_commit": "690dd202b33c6b7ff7efaea12df9752f3f6a0378",
+      "path": "tests/examplefiles/lua/example.lua.output",
+      "license_signal": "GPL-2.0-or-later fixture"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MIT",
+      "url": "https://opensource.org/license/mit",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "BSD-2-Clause",
+      "url": "https://opensource.org/license/bsd-2-clause",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "BSD-3-Clause",
+      "url": "https://opensource.org/license/bsd-3-clause",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0.html",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "GPL-2.0",
+      "url": "https://opensource.org/license/gpl-2.0",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "GPL-3.0",
+      "url": "https://opensource.org/license/gpl-3.0",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "LGPL-2.1",
+      "url": "https://opensource.org/license/lgpl-2-1",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "MPL-2.0",
+      "url": "https://www.mozilla.org/en-US/MPL/2.0/",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "MPL FAQ",
+      "url": "https://www.mozilla.org/en-US/MPL/2.0/FAQ/",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "PSF",
+      "url": "https://docs.python.org/3/license.html",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "GitHub ToS D5/D6",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "HF license metadata",
+      "url": "https://huggingface.co/docs/hub/repositories-licenses",
+      "observed_date": "2026-12-06"
+    },
+    {
+      "title": "Repo2RLEnv third-party notices",
+      "url": "https://github.com/huggingface/Repo2RLEnv/blob/9d8b155766d85f73da6a0c467aec104c821ac49a/THIRD_PARTY_NOTICES.md",
+      "observed_date": "2026-12-06"
+    }
+  ],
+  "merge_review": {
+    "local_same_root_notices": 1521,
+    "local_root_notice_changes": 3,
+    "nonlocal_merges": 2,
+    "nonlocal_license_check": "Both cachetools exact merge LICENSE pages were checked via web and contain MIT terms."
+  },
+  "inventory_scope": "Historical audit of the original source inventory; counts and findings below are retained.",
+  "current_release_scope": {
+    "candidate": "dist/release-v4",
+    "tasks": 1524,
+    "repositories": 35,
+    "pinned_repository_base_pairs": 1233,
+    "excluded_task_ids": [
+      "pallets__flask-6096-original",
+      "pallets__flask-6133-original"
+    ],
+    "excluded_repositories": [
+      "pallets/flask"
+    ],
+    "policy": "docs/release-exclusions.json"
+  },
+  "historical_audit_scope": "Original2026-12-06 audit of1526tasks/36repos; findings retained. Current resolution below supersedes the earlier outstanding-work conclusion for the selected release.",
+  "current_release_resolution": {
+    "date": "2026-12-08",
+    "tasks": 1513,
+    "repositories": 34,
+    "approach": "Apache-2.0 tooling; task components retain applicable upstream terms, following SWE-bench Pro.",
+    "component_attribution": "Exact-base/ancestor and changed merge notices, affected headers, file overrides, full pinned standard texts, modification provenance and embedded verifier attribution packaged.",
+    "inflect": "Exact-base MIT declaration/copyright plus preceding full MIT notice and SPDX migration provenance retained; missing standalone-notice evidence gap resolved.",
+    "original_reports": {
+      "basis": "Applicable repository contribution license under GitHub Terms D.6, subject to separate agreements and third-party material. This is an interpretation, not a new grant.",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#6-contributions-under-repository-license"
+    },
+    "conclusion": "Previous distribution-evidence preparation items addressed under chosen approach. Component obligations remain; no unrestricted downstream model license or exhaustive origin audit is claimed."
+  },
+  "historical_conclusion": "Local execution allowed; redistribution possible with component-specific compliance; current release candidate is not fully cleared for public redistribution or unrestricted ML-training claims.",
+  "historical_limitations": [
+    "Not a legal opinion on every downstream training method, model weight or output.",
+    "Header/diff screening is not an exhaustive provenance audit of every embedded fixture, quotation or newly added file.",
+    "GitHub contribution licensing supports code submissions; original PR descriptions need a documented applicable grant."
+  ]
+}

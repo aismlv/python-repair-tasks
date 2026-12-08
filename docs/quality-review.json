@@ -1,0 +1,1100 @@
+{
+  "schema_version": 1,
+  "reviewed_date": "2026-12-08",
+  "source_collection_tasks": 1524,
+  "release_tasks": 1513,
+  "release_repositories": 34,
+  "automated_checks": {
+    "nonempty_statements": true,
+    "nonempty_reference_patches": true,
+    "nonempty_test_patches": true,
+    "positive_declared_f2p_p2p": true,
+    "strict_source_isolation": true
+  },
+  "manually_reviewed": 50,
+  "reviewed_retained": 39,
+  "excluded_on_review": 11,
+  "coverage": "35 source-repository representatives nearest900-character report, plus15 shortest reports; source statements, source/test changes and declared required tests inspected statically. Not exhaustive semantic certification.",
+  "records": [
+    {
+      "task_id": "pylint-dev__astroid-2570-original",
+      "verdict": "exclude",
+      "reason": "Report only says Post3.3.3; tested attrs annotation-inference behavior is absent.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "d875f9a7d3673d453e559ceaa84502622ef8511e1f95b4317c4b9f051deda3e4",
+        "patch": "554a5e267346039de163c47f0c92e5fbc463e0aca8bb0720772178e4cb0c4741",
+        "test_patch": "8d68c389a275d27b94f71763b79722f7c7e9f8743d4ab6be8d59f61883f89c7b"
+      }
+    },
+    {
+      "task_id": "python-attrs__cattrs-452-original",
+      "verdict": "retain_with_limitations",
+      "reason": "PEP695 work is brief but identifies a concrete standardized feature; type-alias/generic behavior aligns with that scope. Broad/brief statement flag retained.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "b22452bb4250609615e40c55ccd4708561f3c2f547c7e6c75499e0f469bcc0d5",
+        "patch": "737da6e03396b8e96f87a824a974f4d1ea1a8ffe2461e96707b1d4805fe06b9e",
+        "test_patch": "8624cc78f252f6986f15f93113bcda8fd88c006315ba76138b8ad5d5a2059cdb"
+      }
+    },
+    {
+      "task_id": "python-attrs__cattrs-454-original",
+      "verdict": "exclude",
+      "reason": "Report only says Fix regression; no affected behavior or reproduction is supplied for Optional[Any] unstructuring.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "dd0ab16f311d23642508c3b223d6a916364ab2ce756197d6023a5f35a1439e06",
+        "patch": "3fd935547473405bfc72f8af30bbefe9666729203b97a3c4d2030c3755d423e7",
+        "test_patch": "e32abad2115f764ea8ded2eadef031a2056b7d8d29d4e1e9efc418aeb255969b"
+      }
+    },
+    {
+      "task_id": "python-attrs__cattrs-473-original",
+      "verdict": "exclude",
+      "reason": "Doc rework & Any does not specify runtime-type unstructuring semantics enforced by the tests.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "4d9b6915cafd876c39d55a8807c40a3682a9e0ab026822ac35247b4600aa3157",
+        "patch": "d3d7bb9ff3f71d7b9ad9da8f6a568d2d685f41a086b5c4a84b1db40de511bc69",
+        "test_patch": "05e73f2960158961457fb2a52f1fd75f5e54a05d0a8d62da80b8e4ba476bb697"
+      }
+    },
+    {
+      "task_id": "pygments__pygments-2831-original",
+      "verdict": "exclude",
+      "reason": "Update elpi lexer names a component but does not state the new grammar/tokenization behavior required by hidden snippets.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "463db397625c3271145db43e58be0911fbb3fad72a2d4595cd860afef16a9668",
+        "patch": "198f7736c77874a7aa960d5eb3e6d683232a8daac0540a24ba47f75c0897ee4d",
+        "test_patch": "fac9726c7a5b47923af87ebce5d2f996d12e03f06b3c6bb7b418353dafd0d15e"
+      }
+    },
+    {
+      "task_id": "pygments__pygments-2813-original",
+      "verdict": "retain",
+      "reason": "Adding the Hare lexer is a concrete feature; source and tokenization fixtures implement that language.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "6d32750f8ac4125235f44abc3dde54d6faa5674be66f5dc952879086a09ab977",
+        "patch": "b8813f993f4acf84d7190854af17a3f9a66263b870ce572dc698094eaedac631",
+        "test_patch": "49d96a0ae90b9234bf5af7a08f3fdef22a67f4f124028457dc495d904ffccc21"
+      }
+    },
+    {
+      "task_id": "python-attrs__cattrs-443-original",
+      "verdict": "exclude",
+      "reason": "Tweak tagged unions does not specify tag removal/extra-key handling required by the tests.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "1699bc0cf51700b3c4f56c43c3e3bf1d18e873cd533eb2daa123179fc67f5dce",
+        "patch": "23505920beb19cce73c3b5225e5948d2b2c1e359fbf5b71ca2513443a73702d7",
+        "test_patch": "f897aec278bcf4054b677eb070fb1fc02464faf0453cdef1e2b4c1ac9b7980c8"
+      }
+    },
+    {
+      "task_id": "python-attrs__cattrs-464-original",
+      "verdict": "exclude",
+      "reason": "Optimize linecaching does not specify the generated-code cache deduplication behavior enforced by the new regression.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "b9723976b2028e6e9ea54b4dbe6149a3cfd3d308e4d0c94184e51ffed311d2fb",
+        "patch": "4d95872a1c0688b7716962389f9aaebeb4fdd04913f8e09fb56b869540376235",
+        "test_patch": "409117546174e6e4f9e45a0f1c2fda0851cb659bef519e6fad2a4e0b3f4fde10"
+      }
+    },
+    {
+      "task_id": "pygments__pygments-3225-original",
+      "verdict": "retain",
+      "reason": "Adding the Caddy lexer is a concrete feature; source and fixtures implement Caddyfile tokenization.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "b0563d1a16af8ec9d1578e058627bed04ac4b93c9333d6afbb2789863f287e82",
+        "patch": "d3f3fcc973fde0b49a114069f6cf06108a4460eb7913561d4e9ac1627ca43584",
+        "test_patch": "af1096b8ec0d4d835a906c566be35556c16d329c6c58d1f5a42d11196dd3c24c"
+      }
+    },
+    {
+      "task_id": "python-attrs__cattrs-624-original",
+      "verdict": "exclude",
+      "reason": "Report requests Python3.13 testing, while required behavior changes dataclass private-attribute passthrough, also tested on Python3.12.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "1b7616c3faf2d802d0d4e77120ff35af7515453b9b474b978c2be79d5f5b9f9b",
+        "patch": "7104b97c23222350a7751d6e6549a450a4e39bd9577a8a1e806bbd42e931d898",
+        "test_patch": "ad9ac61f06370c4e6a6f525537c808af2f8f62b125c571cccad545f42b171cac"
+      }
+    },
+    {
+      "task_id": "python-attrs__cattrs-501-original",
+      "verdict": "exclude",
+      "reason": "Improve msgspec coverage does not specify enum/Literal/product-type passthrough behavior enforced by tests.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "fbf0d56f3593becebf31dd7a2ada54e2cf19b0c69e7d030df8186bbcb9c072b1",
+        "patch": "52fc1cbe0680310a61296b97229fea7765a49ac636dc901a122dcb1f7a65f286",
+        "test_patch": "be8441311c7b6da1a3d573886a217b3f250243a3312722149e47152438d4d81c"
+      }
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-13650-original",
+      "verdict": "retain",
+      "reason": "Explicitly directs use of config.verbosity; source/tests consistently move verbosity handling to that configuration.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "f5015ce41cb645db0516d0411ab90da51fa27c646248da567b2d9e22c0c62d19",
+        "patch": "c0b04dba211dd6e9965a5513d06896a72eaf32168d9e064431fd1e7a758936ea",
+        "test_patch": "cbf707cd7b8cf662094b49e2375601ae989eaf44f92f35f02e138e727f2b0930"
+      }
+    },
+    {
+      "task_id": "python-attrs__cattrs-485-original",
+      "verdict": "retain_with_limitations",
+      "reason": "Identifies type-alias structuring as broken; reference makes hooks receive the underlying alias base, matching the new type-alias regression. Brief statement flag retained.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "a6de450e4c6b9625069f8b8d8af9b96d07dcc58772381da6c7274e3afede2332",
+        "patch": "946eef13fa86be5efd068f77347756262a73bf2097945e2fb971d520f0ef3554",
+        "test_patch": "fa99a78576b8996f25dce0f9414119e139f989a8e0fbaf2d60b1f06dbf00e8ef"
+      }
+    },
+    {
+      "task_id": "lark-parser__lark-1459-original",
+      "verdict": "exclude",
+      "reason": "Tiny refactor for PR1451 does not state the changed derivation/ambiguity ordering demanded by tests; linked PR content is absent from the supplied statement.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "8626fa2f0c75b8caf584dfc9405a2dea9b5e703ffd44cde1729383da09dca320",
+        "patch": "d521db7f55344b495c80a086e27b50288bfadff39cdbcb51e9cb933698352f02",
+        "test_patch": "2111ca8c756718191cb1503583fe8c299843ffaffd686569db154bb20b9f1c60"
+      }
+    },
+    {
+      "task_id": "more-itertools__more-itertools-1097-original",
+      "verdict": "retain_with_limitations",
+      "reason": "Names concurrent tee, a recognizable extension of itertools.tee; regression checks independent complete consumers. Internal-lock assertion is implementation-specific and disclosed.",
+      "sampling": "15 shortest reports: ambiguity-risk review",
+      "inspected_hashes": {
+        "problem_statement": "d75a51cbb5b7e9c3f1c00f5b59dca4f7c660197d4525893de6b573ebf477e20c",
+        "patch": "0c878726c3e84d254216b47758f5b697efd8fd59a9245e908e36431c99518522",
+        "test_patch": "1730ccc7d8138d6a6742724bf387bf0a4616b789589856b748dc7a804e0c369c"
+      }
+    },
+    {
+      "task_id": "Textualize__textual-5923-original",
+      "repo": "Textualize/textual",
+      "source_url": "https://github.com/Textualize/textual/pull/5923",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report requests manual keys in add_columns; the reference and mixed tuple/label regression test implement that behavior.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "a869b79494eab565fde5a95941694ee09e6f4f12b01514787e8074107b415797",
+        "patch": "596096865b140b5e0e01d9a5fffdce41e738c61839576da19264279080639779",
+        "test_patch": "5d2d5b78a275d091c059c1d4e6235ff4f61c30adc8aa8d7547ba447bcdf91912"
+      },
+      "statement_characters": 909,
+      "source_patch_characters": 2903,
+      "test_patch_characters": 1055,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "adrienverge__yamllint-815-original",
+      "repo": "adrienverge/yamllint",
+      "source_url": "https://github.com/adrienverge/yamllint/pull/815",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The YAML1.2 version must not leak into a following directive-less document; the reset and failing truthy regression match the supplied example.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "02b079b4e1ee394132eedd53c38f57236306c6b40017799d4da95d02faa05c7b",
+        "patch": "24d3b9d57f4a404f09b5343bc706bc8b574057f654fbdca9f71744f2cb9fd4c2",
+        "test_patch": "0116bae1129fbd6849a2a3ca5f9cb648167e25d310bc56bcbb7051cb3ecbe666"
+      },
+      "statement_characters": 877,
+      "source_patch_characters": 1187,
+      "test_patch_characters": 974,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "andialbrecht__sqlparse-792-original",
+      "repo": "andialbrecht/sqlparse",
+      "source_url": "https://github.com/andialbrecht/sqlparse/pull/792",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report asks to preserve SQL hints while stripping ordinary comments; source and tests cover both hint token forms and adjacent ordinary comments.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "4e5b1f05467aa9bd13197e86ba48b46a5255725cbee276b539b13f25d73c6415",
+        "patch": "b15b9f88608d7044ad9c456bd3577a40d4fe3e66e00aff44d28ed85fe1f8194c",
+        "test_patch": "043e124f62e2dff90432b6fa7cbd1e9ce502e5f580d852a655c8027c22770745"
+      },
+      "statement_characters": 942,
+      "source_patch_characters": 3136,
+      "test_patch_characters": 1418,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "cpburnz__python-pathspec-139-original",
+      "repo": "cpburnz/python-pathspec",
+      "source_url": "https://github.com/cpburnz/python-pathspec/pull/139",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The requested newline-aware globstar/basic match-all behavior and scoped DOTALL literal regex updates are explicitly described and exercised.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "9c0bfb74e6198c813050e33ab124cf9fe70babf29e452ad24ebd24241ea43627",
+        "patch": "ebe7c43d5722019d3e3ca4f391f086ff1e70488f174d7e703672e5b641e38d11",
+        "test_patch": "117c9eb4d670b98c853f154aef72f5fde26bc5c505594c705ffc2c01557eee68"
+      },
+      "statement_characters": 986,
+      "source_patch_characters": 2903,
+      "test_patch_characters": 19195,
+      "native_f2p_count": 29,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "dateutil__dateutil-1583-original",
+      "repo": "dateutil/dateutil",
+      "source_url": "https://github.com/dateutil/dateutil/pull/1583",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report identifies leap-year yearday366 incorrectly reaching December30; the conditional adjustment and ordinal-day tests address that exact boundary.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "f7940493bc5ffcdd291556043e8e2c1ffaad9eeca2d4c4ddb63e91d8e8bb055c",
+        "patch": "ed1c9da914b3ad6c0ff84d36f47bb2f7f33de0c15384d781ba991a8e4e45cec4",
+        "test_patch": "c86aaa89435a2a208ed1545624ba9d2f9e6c64a4ba44147b080574c556ecbf75"
+      },
+      "statement_characters": 960,
+      "source_patch_characters": 1669,
+      "test_patch_characters": 695,
+      "native_f2p_count": 2,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "executablebooks__markdown-it-py-391-original",
+      "repo": "executablebooks/markdown-it-py",
+      "source_url": "https://github.com/executablebooks/markdown-it-py/pull/391",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain_with_caveat",
+      "verdict": "retain_with_caveat",
+      "reason": "The public add_terminator_char/terminator_re feature is clear, but the report describes _terminator_chars seeded from defaults while the reference/test require _extra_terminator_chars containing extras. The internal representation assertion is not a public behavior requirement.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "f63ce831a8fd19b30dfa1fa485c45a170256b33027303b68de07e5a7cb0d5af5",
+        "patch": "ea4fdd80788c3aab0f566804b42cc3f3f67ad1f66dbc16965f10d5bc9bcd96e0",
+        "test_patch": "4f0ac837e29baad45e39d1695d8f590b4be21c8bc26b93df50fbc3644faae547"
+      },
+      "statement_characters": 1227,
+      "source_patch_characters": 5721,
+      "test_patch_characters": 1796,
+      "native_f2p_count": 3,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "implementation_coupling"
+    },
+    {
+      "task_id": "jaraco__inflect-284-original",
+      "repo": "jaraco/inflect",
+      "source_url": "https://github.com/jaraco/inflect/pull/284",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The currency API, cents fraction, half-up rounding, andword handling and bad-value exception are described and exercised by the new tests.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "ac494b7a1105e6c0113b833708521b9da714a1b4cf3ce24ba117250ff9a6aa7e",
+        "patch": "c3043d8cf15f6ff0829cf576f443f622ca43bbd3b9c2227250f68f9d61cef482",
+        "test_patch": "c6fabc74c0969e2ddb23b9de928d84a6ea7e8db1a955c40a57a044ebc60794a1"
+      },
+      "statement_characters": 897,
+      "source_patch_characters": 3441,
+      "test_patch_characters": 1552,
+      "native_f2p_count": 5,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "lark-parser__lark-1614-original",
+      "repo": "lark-parser/lark",
+      "source_url": "https://github.com/lark-parser/lark/pull/1614",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "Discarding the nonrecursive transformer root should return None; the empty-stack guard and paired transformer regression implement that result.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "372476061204678b423995f3aedd0f12cb58f87d374b1667232395a7e7d07ff4",
+        "patch": "8c03f855e90bbf9aa1e4b4ff22ed4ae69ddb8cedef96b7235e03c3864207a15b",
+        "test_patch": "5aa56e28485e0351f1e795591934cdac6637f959e4f54d8f6de893851dc3b344"
+      },
+      "statement_characters": 929,
+      "source_patch_characters": 605,
+      "test_patch_characters": 859,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "lepture__mistune-459-original",
+      "repo": "lepture/mistune",
+      "source_url": "https://github.com/lepture/mistune/pull/459",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "Quote/backslash escaping for inline, image and reference titles is described; the source helper and round-trip cases cover those paths.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "0d26814a13aa570403d72984982650f694070398d8e2ae9aabf08478f50508c7",
+        "patch": "88e1d2d768e55e930e17a66b21cf912997f2f6203835fdc99c7fc017b440832c",
+        "test_patch": "8b81c2635b2afffbb221806bdc1f10ff7b9ed3b0611c0dd9ae8fa6e101b7772f"
+      },
+      "statement_characters": 879,
+      "source_patch_characters": 1618,
+      "test_patch_characters": 850,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "mahmoud__boltons-474-original",
+      "repo": "mahmoud/boltons",
+      "source_url": "https://github.com/mahmoud/boltons/pull/474",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report requests one-level flattening of multiple update iterables while retaining order/deduplication and tuple elements; the fix and tests match.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "3780ee81c46a8ba336dd9b357b74a4093a8078fa0febb4565536130821b57af9",
+        "patch": "7b8ab260906c111ef97e3e72d07d2e2e84f7d9345dc176385d0c483e25a66a54",
+        "test_patch": "52db899217b239c13df49ddf62fbed0bc2529baccced3003d16f019f0374095e"
+      },
+      "statement_characters": 919,
+      "source_patch_characters": 1186,
+      "test_patch_characters": 1079,
+      "native_f2p_count": 4,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "marshmallow-code__marshmallow-2654-original",
+      "repo": "marshmallow-code/marshmallow",
+      "source_url": "https://github.com/marshmallow-code/marshmallow/pull/2654",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain_with_caveat",
+      "verdict": "retain_with_caveat",
+      "reason": "Removal of serialization_type and float-preserving TimeDelta serialization/deserialization are described and tested. A native F2P additionally demands a new exact invalid-precision message prefix (one of: weeks) absent from the report.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "7b94c7ba181dbb6dc3237696e099d556c8c5f2e3c57efc2f0f74dc08fba297b6",
+        "patch": "ac5ca82690a5b5425a251aa079fe36c234d48bfabfc2c1078af8d8370a8a90eb",
+        "test_patch": "655c8e99db38e0b2718563652d6ec499c8d783ae6f21fba398c8131469d904a1"
+      },
+      "statement_characters": 1126,
+      "source_patch_characters": 7798,
+      "test_patch_characters": 11416,
+      "native_f2p_count": 3,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "implementation_coupling"
+    },
+    {
+      "task_id": "more-itertools__more-itertools-1139-original",
+      "repo": "more-itertools/more-itertools",
+      "source_url": "https://github.com/more-itertools/more-itertools/pull/1139",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "ValueError for windowed n=0 is the explicit requested behavior; implementation and invalid-n regression match while preserving negative-n rejection.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "6cbeab47e65556169c9d90698d3c44e6027766f1960031adfaf50b08a595860e",
+        "patch": "8b5d069d871e3854df88a9828ecc6d082c17eaa904b53022bfe09e1ad82d19a0",
+        "test_patch": "306c64d50e55529fe4e65068f33730b0599a30279c0e505609b5711b5d2f14fb"
+      },
+      "statement_characters": 899,
+      "source_patch_characters": 586,
+      "test_patch_characters": 1020,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pallets__click-3239-original",
+      "repo": "pallets/click",
+      "source_url": "https://github.com/pallets/click/pull/3239",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The default-value/default-activation distinction and nonboolean sentinel are described; the boolean literal correction and prompt/flag tests implement that distinction.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "ea8eb4186298db959acba3a7601d826c53eb0b6a13a04f84b62b2aa6239c3f0e",
+        "patch": "297dba7b7eb152876699431d3943ceef4b376aef5e7af809c3c669f937713f0c",
+        "test_patch": "e53711616916cb6b9c4c91da07aaef55a365f9593e9db1deca0ad9517f28ddce"
+      },
+      "statement_characters": 895,
+      "source_patch_characters": 8534,
+      "test_patch_characters": 3878,
+      "native_f2p_count": 4,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pallets__jinja-1762-original",
+      "repo": "pallets/jinja",
+      "source_url": "https://github.com/pallets/jinja/pull/1762",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "Passing context to pass_context tests used by select is the stated defect and is directly exercised by the added regression.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "4676d1d66c19d6913d7612d888017a27da101689009713371fd8ae77c3a62d57",
+        "patch": "b449ed3d9a2f0b2e989e8682af14bdb0c68a5ead2d06e989d56a1cb11ac186fe",
+        "test_patch": "e57d3f01931f8de360bda5377d9592c1ccf78b029f74102ce1541a2559463adc"
+      },
+      "statement_characters": 936,
+      "source_patch_characters": 950,
+      "test_patch_characters": 780,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pallets__werkzeug-3243-original",
+      "repo": "pallets/werkzeug",
+      "source_url": "https://github.com/pallets/werkzeug/pull/3243",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "exclude",
+      "verdict": "exclude",
+      "reason": "The reference scientific-notation expansion misplaces a negative sign for small signed floats: str(-1e-5) has left=-1 and exp=-5, so the new small-value branch constructs 0.000-10 rather than a valid negative URL. Signed floats are already supported, and expanding scientific notation is part of the report. The invalid-match test branch also calls bound_map.match() without the intended path, weakening rejection coverage. Static inspection only; no task code was executed.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "47ebfd797f60c68a62e30b8e42e04fbd775455ec7ead0ec7cbfc267d3194a9f7",
+        "patch": "e3af5af1a03e90e1923bb24a4dedc6615487bf762f1703a5444afddbde433b2d",
+        "test_patch": "d964006257516e2f6a50c6eef0f46644c1b3176f54e08e20ec17e005d92631e8"
+      },
+      "statement_characters": 904,
+      "source_patch_characters": 9914,
+      "test_patch_characters": 5749,
+      "native_f2p_count": 11,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "incorrect_reference_behavior"
+    },
+    {
+      "task_id": "prompt-toolkit__python-prompt-toolkit-2148-original",
+      "repo": "prompt-toolkit/python-prompt-toolkit",
+      "source_url": "https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2148",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The described quote, 8-bit CSI and raw escape marker injection paths correspond directly to the escaping changes and interpolation tests.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "d8360ff751cf246d610aee35e1e3f51dcf9de63b79f30bf32938239e04d53d76",
+        "patch": "17d5cbada9502ff6e8d5faaed4e071ab88831108fb6c59241a199b41642f18db",
+        "test_patch": "9cfc2feea691916d20e0128d1d5d0fe83daed284f07e3c246a20cb19a9044b8c"
+      },
+      "statement_characters": 875,
+      "source_patch_characters": 1215,
+      "test_patch_characters": 1441,
+      "native_f2p_count": 2,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pygments__pygments-3069-original",
+      "repo": "pygments/pygments",
+      "source_url": "https://github.com/pygments/pygments/pull/3069",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The stated common Haskell single-character escape literals become String.Char through the new lexer rule and snippet/expected-token updates.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "e0da1012bbaab57450824be3552fb9fc42dd04cef356f1fa07bda4bbf12e433a",
+        "patch": "10c80bbb362d4028c167ba7f2f0b8891efa03ad8d52e2cb402155ba91663532a",
+        "test_patch": "f153141ef3407404d86e029ad38de796cff183c32d806b294cb62da42e5d3de3"
+      },
+      "statement_characters": 888,
+      "source_patch_characters": 798,
+      "test_patch_characters": 1651,
+      "native_f2p_count": 3,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pylint-dev__astroid-3240-original",
+      "repo": "pylint-dev/astroid",
+      "source_url": "https://github.com/pylint-dev/astroid/pull/3240",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The classless classmethod super crash, zero-argument fallback and two-argument Super inference are described and checked explicitly.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "8f9781af165886d1c7c5faa99dd0196fde0b9cc3963737fcadf0dfc53a4914ae",
+        "patch": "09b8041c6b92c2419a305679f7ad0c11e6cf3140e1f53ba025fd1e1a73f69be5",
+        "test_patch": "2642d521ffac1981f1cfcfd007317edc98359c73230408d9176e98af6a77bda7"
+      },
+      "statement_characters": 895,
+      "source_patch_characters": 1232,
+      "test_patch_characters": 1282,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pylint-dev__pylint-11294-original",
+      "repo": "pylint-dev/pylint",
+      "source_url": "https://github.com/pylint-dev/pylint/pull/11294",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "exclude",
+      "verdict": "exclude",
+      "reason": "The report requests a generic is_module_member helper and refactor for speed. The reference and native F2P test_is_typing_member_is_deprecated additionally require deprecating the old is_typing_member API and emitting a particular DeprecationWarning, which the report never requests. Adding the new helper while retaining the old compatible API would satisfy the stated request but fail this undisclosed requirement.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "9926d1d59d6984093238e38e2a592663401c75c51080df49992c872318360902",
+        "patch": "1d1e5940fe365aa4e01f327058f0e3c208ef74cbffcdce304986479775cae6b5",
+        "test_patch": "7db31a5054b4275c002989a5fd6a744f4b235ccd794e382cf68553786fa2bf99"
+      },
+      "statement_characters": 682,
+      "source_patch_characters": 10487,
+      "test_patch_characters": 6839,
+      "native_f2p_count": 9,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "underspecified_secondary_requirement"
+    },
+    {
+      "task_id": "pypa__packaging-1356-original",
+      "repo": "pypa/packaging",
+      "source_url": "https://github.com/pypa/packaging/pull/1356",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "Folding every splitlines boundary and enforcing a single-line summary are explicitly requested; the regex, output-header tests and summary tests match.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "fa713632e94bcd83d8f8feb014071ff60d763c910507073965109488ded13341",
+        "patch": "a6cfab027d0737bc69f2bc96c4b2beccb6e6b48af8c426cca6418112ff60df91",
+        "test_patch": "af788d72f8fbb9ce8c48c1fe32093eb692e71ecdb6ab637806f1575903363ac1"
+      },
+      "statement_characters": 909,
+      "source_patch_characters": 2259,
+      "test_patch_characters": 2488,
+      "native_f2p_count": 12,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pyparsing__pyparsing-644-original",
+      "repo": "pyparsing/pyparsing",
+      "source_url": "https://github.com/pyparsing/pyparsing/pull/644",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report specifies escaping C0/DEL controls in the debug source line and compensating caret position; code and the carriage-return debug transcript match.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "142e3e798e437d415a848c3b2375dc07c42c99b25ebfdfbee2415c0ff41f0812",
+        "patch": "030c746c83c4058d3b193e526a121640f6f2720bab366f030c1558e3791ce3a5",
+        "test_patch": "60e5ff0ec21322e01185da0b89c2ec76bfde67b56cc01beb1de07ea1f833f6ce"
+      },
+      "statement_characters": 764,
+      "source_patch_characters": 2191,
+      "test_patch_characters": 1921,
+      "native_f2p_count": 6,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pytest-dev__pluggy-695-original",
+      "repo": "pytest-dev/pluggy",
+      "source_url": "https://github.com/pytest-dev/pluggy/pull/695",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report identifies specname hook aliases bypassing subset removal; exclusion based on registered hook implementations and the alias regression address it.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "9ca59ff0648efd8b4668564f770fa40a2af3d4fa1216508967340ff7f1ee2546",
+        "patch": "a6d8702ca1a42e34d57f1196ab887b08a6a399fcb44a87f602faed140c1101da",
+        "test_patch": "c1a03fb22f2d66ad541cac16929af6f4bc1e51a0ede5207b7b8488371a1a8f02"
+      },
+      "statement_characters": 862,
+      "source_patch_characters": 1830,
+      "test_patch_characters": 1313,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "pytest-dev__pytest-13426-original",
+      "repo": "pytest-dev/pytest",
+      "source_url": "https://github.com/pytest-dev/pytest/pull/13426",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain_with_caveat",
+      "verdict": "retain_with_caveat",
+      "reason": "Namespace-package pyargs discovery is the identified feature and the tests exercise it. The reference gates discovery on consider_namespace_packages=true, whereas the report initially describes discovery unconditionally and presents that setting as affecting module names. Preserve the original report with this scope caveat.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "5070cd044c5c8d96f9ac159dda357b9f68ce2d5257ec830fa2296b8a81634604",
+        "patch": "3d187f939693699f6139fd250d06bf6e4ebf17a474398ea6b2103a4e2627dc7a",
+        "test_patch": "7da6a787159f0ca83b948b1c3f4a7158621b73eb985ce6445ca9d34311a24ef0"
+      },
+      "statement_characters": 895,
+      "source_patch_characters": 4609,
+      "test_patch_characters": 4227,
+      "native_f2p_count": 5,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "configuration_scope"
+    },
+    {
+      "task_id": "python-attrs__attrs-1541-original",
+      "repo": "python-attrs/attrs",
+      "source_url": "https://github.com/python-attrs/attrs/pull/1541",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain_with_caveat",
+      "verdict": "retain_with_caveat",
+      "reason": "Expose converter as a decorator similar to validator is a brief but identifiable API request; functional converter/context tests align. Most report text is boilerplate, and some unit tests also require the private _converter representation.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "53f95958ec98be711c9d638fe4325d124fd6808f0e397b8ca38b5da2bbacc75a",
+        "patch": "820263978e6e4c01ba92556481e734660a40e7f91d4ea5ba4326a2d3eb7dda62",
+        "test_patch": "7a2b2a1875ed34a714e9d5ee078a507d952a0acec6ea9403fa866fc86fd12330"
+      },
+      "statement_characters": 2132,
+      "source_patch_characters": 2746,
+      "test_patch_characters": 2651,
+      "native_f2p_count": 5,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "terse_request_and_internal_checks"
+    },
+    {
+      "task_id": "python-attrs__cattrs-666-original",
+      "repo": "python-attrs/cattrs",
+      "source_url": "https://github.com/python-attrs/cattrs/pull/666",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report requires full BaseException.args, pickling and preserved ForbiddenExtraKeysError display; constructor/__str__ changes and round-trip tests implement them.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "4421a3bb4d9b15b13f45ce25aaea0ca45365c9aecd4c4f2de9dec913f7bef040",
+        "patch": "dcfedeeab59b63b9ac52675a27c406da229a3456ac3bf2a0cc385a34f079bb8a",
+        "test_patch": "3c675319a9e8fe9a6809e031a4cccdc923950bd63b0216c9a2d5028699a3dc07"
+      },
+      "statement_characters": 888,
+      "source_patch_characters": 3311,
+      "test_patch_characters": 3472,
+      "native_f2p_count": 4,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "python-humanize__humanize-297-original",
+      "repo": "python-humanize/humanize",
+      "source_url": "https://github.com/python-humanize/humanize/pull/297",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The timezone of an aware datetime should determine today; naturalday/naturaldate changes and cross-timezone regression examples align.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "bee6f170a7662145667a2f65f814513a25180d7e12e8981c39e15e67e676f030",
+        "patch": "7f86e1476b0282fd11622609bc45005fb12174c9d9682979224c03e8deda105f",
+        "test_patch": "f6b52e18f2f168ada7c445aeb46ec9feba337e01bb582ef40c9515a262b61cfa"
+      },
+      "statement_characters": 899,
+      "source_patch_characters": 2109,
+      "test_patch_characters": 1473,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "python-poetry__tomlkit-651-original",
+      "repo": "python-poetry/tomlkit",
+      "source_url": "https://github.com/python-poetry/tomlkit/pull/651",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report explicitly requests astimezone without a timezone argument, preserving explicit None/local behavior and wrapped DateTime results; the small fix and regression match.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "8a4076ccba17f6952cb227a207469da3d010b40e3722f98e174c57a5d15e636d",
+        "patch": "bb06b682511956ff53b3f6b5b583257bf892b6babbc572f513cf5388d21cf2ab",
+        "test_patch": "0a34cd8232d6a91ed9b697fadcebefd2f2de0a6c50fdbb5cd07cb20bcf5cce81"
+      },
+      "statement_characters": 850,
+      "source_patch_characters": 1160,
+      "test_patch_characters": 950,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "python__typing_extensions-333-original",
+      "repo": "python/typing_extensions",
+      "source_url": "https://github.com/python/typing_extensions/pull/333",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain_with_caveat",
+      "verdict": "retain_with_caveat",
+      "reason": "The title identifies dropping a runtime error in PEP705; the existing mutable-to-ReadOnly TypedDict override error is removed and its test changed accordingly. The report itself is only a title plus an external discussion link, so context is sparse; the linked discussion was not fetched in this review.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "bd0df27c948bbbbe1729f6410dd3c741d3ec3fd8ce4f1a90b01c0804f21fe7a6",
+        "patch": "38b1c2f5346b37aee0e78942fbe05ad3a39d7442c60d06edab6e96fc352ffe41",
+        "test_patch": "8301175444de00a09095cc44bcf208c934314ae14bffeda1fed3eaa7042a5d89"
+      },
+      "statement_characters": 140,
+      "source_patch_characters": 1216,
+      "test_patch_characters": 820,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "brief_external_context"
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-12929-original",
+      "repo": "sphinx-doc/sphinx",
+      "source_url": "https://github.com/sphinx-doc/sphinx/pull/12929",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report specifies .jinja then legacy _t lookup in template search paths; the fallback implementation and custom-template preference tests match.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "eb7455db84ab9ab343710807b8c39a325aea398b002262d16ed0a6655a90a53c",
+        "patch": "c0aa7b738e38c70a61d454087bfa08c1a42c12b300fae835b965828f4ea01c16",
+        "test_patch": "01b1bd6618f91736118be987dcda357977736fdb676426b7c1e6ed40e92dc177"
+      },
+      "statement_characters": 620,
+      "source_patch_characters": 1505,
+      "test_patch_characters": 3077,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "sympy__sympy-27397-original",
+      "repo": "sympy/sympy",
+      "source_url": "https://github.com/sympy/sympy/pull/27397",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "IdentityOperator deprecation in favor of S.One is explicit; warning emission and warning-aware retained identity tests match the requested API transition.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "e04acd5e3bb8c6c9dda7c6c725df53ed836ba241fbdd76eb2f706e837d3ac5f8",
+        "patch": "1661860cb44acde9562c3caf2deb4b6c5635bc0e4e14e19477d2d82e8ebcf5b0",
+        "test_patch": "3a6f94b94ecdbb13fe8d6fe2afbaf6f1e881be0ef19f345652df38d36ccbf087"
+      },
+      "statement_characters": 893,
+      "source_patch_characters": 3653,
+      "test_patch_characters": 5239,
+      "native_f2p_count": 5,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "tkem__cachetools-388-original",
+      "repo": "tkem/cachetools",
+      "source_url": "https://github.com/tkem/cachetools/pull/388",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The class-level obj=None introspection warning is identified; bypassing instance replacement and the autospec warning regression address it.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "2337857be6c41d316f9a8b1e86f7555e0e42ba50f424c5a20663ccd5dd23693b",
+        "patch": "ae19fa71aafac674e9081af77c1151f6d26663109d7c8b3754c1c20c4e3719e1",
+        "test_patch": "152b3bdaa93b155490de00a749df713876b91ac8013a40228690f8e66aa9208f"
+      },
+      "statement_characters": 960,
+      "source_patch_characters": 847,
+      "test_patch_characters": 672,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "tox-dev__filelock-723-original",
+      "repo": "tox-dev/filelock",
+      "source_url": "https://github.com/tox-dev/filelock/pull/723",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "Boolean/nonfinite/invalid lease durations and the preserved positive-duration message prefix are explicitly requested and exercised by the new error cases.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "50a9c2b08e54c0b093619ff4c546b942398dbdb7ed7f2095899f7294430960fb",
+        "patch": "49a2f6e127240b7e31b73debb0dd01eec512b744a7f829aa979a9b42711e6932",
+        "test_patch": "d050704ccff38211a77c1660dbd516821104954810b094f9abcc0769ca9b1add"
+      },
+      "statement_characters": 925,
+      "source_patch_characters": 1458,
+      "test_patch_characters": 2449,
+      "native_f2p_count": 5,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "tox-dev__platformdirs-582-original",
+      "repo": "tox-dev/platformdirs",
+      "source_url": "https://github.com/tox-dev/platformdirs/pull/582",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The report gives Android current-user/adopted-storage paths and user0 fallback; the helper and multi-property parameterized tests implement those cases.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "1daf8363ed91b5f193946b2403a200df862508d64fb62c4339f0d8d318c45aa7",
+        "patch": "ccfecc7cd971086535a3db5e3d0907cc31bf7eb480a4b7c113a2c46ab97bcca3",
+        "test_patch": "b15dfef6005d3b27fa33d8d0b8cd47a74f249f48aed6f3faea53d5518ff98253"
+      },
+      "statement_characters": 913,
+      "source_patch_characters": 4822,
+      "test_patch_characters": 2527,
+      "native_f2p_count": 20,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    },
+    {
+      "task_id": "tqdm__tqdm-1703-original",
+      "repo": "tqdm/tqdm",
+      "source_url": "https://github.com/tqdm/tqdm/pull/1703",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain_with_caveat",
+      "verdict": "retain_with_caveat",
+      "reason": "Both negative intervals and pandas3 compatibility are described and changed. The sampled native F2P set contains only test_format_interval; adapted pandas tests alone do not establish a causal failing-before/passing-after result on pandas3. Retain with narrower demonstrated grading scope.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "f23d7c9a9d3d5d042710780a722f7367c7d63ed7459363a2016d64f7965561f0",
+        "patch": "4d04622c48ffefb597b7e38f92f55e45d462701670be8125f6f45f2446c1a6d8",
+        "test_patch": "da8029b0d852120bfe2c2155f5e38a46b422c8f1a4f965d8e22d32e6a1e5662a"
+      },
+      "statement_characters": 858,
+      "source_patch_characters": 1247,
+      "test_patch_characters": 3730,
+      "native_f2p_count": 1,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "partial_grading_scope"
+    },
+    {
+      "task_id": "urllib3__urllib3-5177-original",
+      "repo": "urllib3/urllib3",
+      "source_url": "https://github.com/urllib3/urllib3/pull/5177",
+      "sampling": "one per source repository, nearest 900-character report",
+      "decision": "retain",
+      "verdict": "retain",
+      "reason": "The requested CR/LF/NUL replacement, edge whitespace trimming and preserved obs-fold handling correspond to the normalization change and unit/socket regressions.",
+      "inspected_fields": [
+        "problem_statement",
+        "patch",
+        "test_patch",
+        "fail_to_pass"
+      ],
+      "inspected_hashes": {
+        "problem_statement": "423c5e68a5d1f3013b290e563609cccb0c1495ef03e913bdadcb6b1e06149041",
+        "patch": "934bbe0ed8f772b28d286ab70b6aeb18d65012b4704fe619d58c0b3b49ff0bcd",
+        "test_patch": "9c9bbad56923de320285301148aaaf4c3c19f8be58f947eb1af72d10e341cc36"
+      },
+      "statement_characters": 858,
+      "source_patch_characters": 1560,
+      "test_patch_characters": 2720,
+      "native_f2p_count": 11,
+      "execution_validity": "Not re-executed in this review; existing control qualification is a separate evidence stream.",
+      "alignment_verdict": "aligned"
+    }
+  ],
+  "limits": [
+    "Execution qualification is targeted, not proof of complete functional correctness.",
+    "Unreviewed statements can remain ambiguous; original reports may disclose solutions.",
+    "This collection is useful training/evaluation material, not a pristine benchmark split."
+  ]
+}

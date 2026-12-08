@@ -1,0 +1,59 @@
+{
+  "source_repository": "https://github.com/aismlv/kaggle-gemma-4-developer-agent",
+  "source_commit": "c30672e",
+  "files": {
+    "scripts/repair_tasks/workflow.py": {
+      "source": "scripts/repair_tasks/workflow.py",
+      "sha256": "38a7a56439f73e22409a3f8120fd05224c48ebeaa0620c5c10011bf39c2a383b"
+    },
+    "scripts/repair_tasks/expansion.py": {
+      "source": "scripts/repair_tasks/expansion.py",
+      "sha256": "29cd6e2445da0ec9444028b2e2400b598202154dafdadfd7d00e9436e6567046"
+    },
+    "scripts/repair_tasks/original.py": {
+      "source": "scripts/repair_tasks/original.py",
+      "sha256": "39246eed22960e37d083483a4e005cc89563834a3a8e5e29a9b93dd73ee10da9"
+    },
+    "scripts/repair_tasks/recovery.py": {
+      "source": "scripts/repair_tasks/recovery.py",
+      "sha256": "5a0f83531319951634ef1819130b14a7e611e69033827f5145e4779fd35590e5"
+    },
+    "scripts/repair_tasks/isolation.py": {
+      "source": "scripts/repair_tasks/isolation.py",
+      "sha256": "b3a32c6e9673d91f365889b74336bffd6fad530c80e0c8bb120d385b8d40549a"
+    },
+    "scripts/repair_tasks/rebuild_images.py": {
+      "source": "scripts/repair_tasks/rebuild_images.py",
+      "sha256": "176865eff60a41994d92a6035680882d6ab5028392bf949e24183f3ed5abf16e"
+    },
+    "scripts/repair_tasks/click-dependencies.in": {
+      "source": "scripts/repair_tasks/click-dependencies.in",
+      "sha256": "523ed67a2f69addd8e066813a0ab6d1a14061c7c56b324bcc66710bacd34e53b"
+    },
+    "scripts/repair_tasks/click-dependencies.lock": {
+      "source": "scripts/repair_tasks/click-dependencies.lock",
+      "sha256": "43afc44fbeca75dd05ee7cc352c76d4c529d9855d05a5f2aa30cc175429af83c"
+    },
+    "scripts/repair_tasks/starlette-dependencies.in": {
+      "source": "scripts/repair_tasks/starlette-dependencies.in",
+      "sha256": "c5029139efd6b8ac9e718afe4f9eed83bc742685ab4b16493c800de3ff86898b"
+    },
+    "scripts/repair_tasks/starlette-dependencies.lock": {
+      "source": "scripts/repair_tasks/starlette-dependencies.lock",
+      "sha256": "52a523362e27d092e1f6cd2865314ca423aedfb6e54c729f9e04a16246ab9ae3"
+    }
+  },
+  "excluded": [
+    "agent/ and agent profiles",
+    "competition-provided task data and labels",
+    "Kaggle wheels and official grader",
+    "private result archives and model traces",
+    "historical hard-coded split consumers",
+    "all competition-only policies, CLI profiles and tests"
+  ],
+  "notes": [
+    "Original mining history retained as provenance, not a dependency.",
+    "Frozen dataset publication is distinct from new mining. Existing controls are historical evidence; rebuilt images require requalification."
+  ],
+  "competition_rules_location": "Original competition repository: scripts/repair_tasks/{expansion,sampling,append_split,competition}.py and tests/test_repair_*.py"
+}

@@ -1,0 +1,171 @@
+{
+  "tasks": 1513,
+  "repositories": 34,
+  "unique_repair_families": 1212,
+  "extra_variants_beyond_one_per_family": 301,
+  "unique_repository_base_pairs": 1224,
+  "intents": {
+    "feature": 278,
+    "bug_fix": 1059,
+    "compatibility_deprecation": 12,
+    "presentation_change": 4,
+    "performance": 34,
+    "compatibility": 48,
+    "deprecation": 27,
+    "refactor": 47,
+    "maintenance": 1,
+    "typing": 2,
+    "testing": 1
+  },
+  "historical_partitions": {
+    "training": 1160,
+    "supplementary": 303,
+    "validation": 50
+  },
+  "repositories_by_task_count": {
+    "sympy/sympy": 184,
+    "pytest-dev/pytest": 171,
+    "pylint-dev/astroid": 169,
+    "pypa/packaging": 117,
+    "tox-dev/platformdirs": 108,
+    "pygments/pygments": 104,
+    "pallets/click": 90,
+    "more-itertools/more-itertools": 76,
+    "pallets/werkzeug": 52,
+    "python-attrs/cattrs": 46,
+    "tox-dev/filelock": 42,
+    "mahmoud/boltons": 40,
+    "lepture/mistune": 39,
+    "urllib3/urllib3": 38,
+    "python-humanize/humanize": 26,
+    "python-poetry/tomlkit": 26,
+    "pytest-dev/pluggy": 25,
+    "lark-parser/lark": 24,
+    "sphinx-doc/sphinx": 23,
+    "jaraco/inflect": 22,
+    "adrienverge/yamllint": 15,
+    "andialbrecht/sqlparse": 13,
+    "pallets/jinja": 13,
+    "pyparsing/pyparsing": 10,
+    "tqdm/tqdm": 10,
+    "executablebooks/markdown-it-py": 9,
+    "dateutil/dateutil": 4,
+    "marshmallow-code/marshmallow": 4,
+    "prompt-toolkit/python-prompt-toolkit": 4,
+    "tkem/cachetools": 3,
+    "cpburnz/python-pathspec": 2,
+    "python-attrs/attrs": 2,
+    "Textualize/textual": 1,
+    "python/typing_extensions": 1
+  },
+  "family_size_distribution": {
+    "1": 1044,
+    "2": 109,
+    "6": 6,
+    "4": 15,
+    "3": 26,
+    "5": 8,
+    "8": 2,
+    "14": 1,
+    "7": 1
+  },
+  "families_spanning_repositories": 0,
+  "families_spanning_historical_partitions": 166,
+  "families_spanning_training_and_validation": 0,
+  "source_patch_files": {
+    "min": 1,
+    "median": 2,
+    "p90": 4,
+    "max": 22,
+    "total": 3493
+  },
+  "source_changed_lines": {
+    "min": 1,
+    "median": 16,
+    "p90": 87,
+    "max": 1451,
+    "total": 59929
+  },
+  "one_file_source_patches": 448,
+  "multi_file_source_patches": 1065,
+  "report_characters": {
+    "min": 14,
+    "median": 912,
+    "p90": 2909,
+    "max": 16937,
+    "total": 1871738
+  },
+  "fail_to_pass_tests": {
+    "min": 1,
+    "median": 2,
+    "p90": 11,
+    "max": 341,
+    "total": 7661
+  },
+  "pass_to_pass_tests": {
+    "min": 1,
+    "median": 116,
+    "p90": 1010,
+    "max": 7676,
+    "total": 888476
+  },
+  "extracted_test_patch_records": 1513,
+  "pipelines": {
+    "pr_runtime": 1513
+  },
+  "merge_dates": {
+    "known": 1513,
+    "earliest": "2023-07-02",
+    "latest": "2026-11-07"
+  },
+  "source_license_labels": {
+    "MIT": 625,
+    "NOASSERTION": 508,
+    "BSD-3-Clause": 211,
+    "MPL-2.0": 1,
+    "BSD-2-Clause": 167,
+    "PSF-2.0": 1
+  },
+  "source_notice_urls_present": 1513,
+  "historical_isolation_receipts": {
+    "receipts": 1513,
+    "passed": 1513
+  },
+  "isolation_statuses": {
+    "strict_pass": 1513
+  },
+  "tasks_with_additional_unchanged_baseline_failures": 38,
+  "release_file_bytes": {
+    "LICENSE": 822,
+    "source-notices.json": 5720964,
+    "THIRD_PARTY_NOTICES.md": 1708,
+    "task-assets.tar.gz": 49256183,
+    "README.md": 11368,
+    "manifest.json": 5403497,
+    "checksums.json": 1884,
+    "license-texts.json": 2980,
+    "release-exclusions.json": 3699,
+    "LICENSES/PSF-2.0.txt": 2427,
+    "LICENSES/MPL-2.0.txt": 16727,
+    "LICENSES/GPL-2.0-only.txt": 17337,
+    "LICENSES/BSD-2-Clause.txt": 1267,
+    "LICENSES/LGPL-2.1-only.txt": 26001,
+    "LICENSES/SPDX-Apache-2.0.txt": 10280,
+    "LICENSES/MIT.txt": 1078,
+    "LICENSES/GPL-3.0-only.txt": 34674,
+    "LICENSES/BSD-3-Clause.txt": 1460,
+    "LICENSES/Apache-2.0.txt": 11357,
+    "data/agent-inputs.jsonl": 2195847,
+    "data/tasks.jsonl": 107961377
+  },
+  "asset_archive_sha256": "e1ac63ec980a13d82f157d71462093ac7d6d33a10f81cc69e1347fb5da12a053",
+  "limitations": [
+    "Historical partitions are provenance, not a new recommended or pristine split.",
+    "Related task variants are not independent observations; keep whole families and repositories together.",
+    "F2P/P2P totals count task-test occurrences, not unique tests across repositories.",
+    "Targeted controls and hashes do not establish exhaustive semantic correctness; see qualification receipts for tested platform, scope and recovery coverage.",
+    "Pipeline task.toml dates are preserved mining metadata; missing dates are reported, not inferred.",
+    "Patch file counts use git diff headers, including documentation and changelog paths.",
+    "License labels are descriptive detections, not a blanket license or an AND/OR interpretation."
+  ]
+}
