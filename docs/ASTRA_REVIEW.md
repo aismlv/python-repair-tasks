@@ -26,5 +26,5 @@ coverage and disclosed semantic sample in [VALIDATION.md](VALIDATION.md).
 Private creation requires an explicit `--private`; public creation requires
 `--public`. Visibility is bound in pending state and download receipts. The
 publisher never changes an existing repository's visibility. GitHub was private
-at this review checkpoint; the replication code is now public at v0.1.2. The exact private dataset commit and download verification are recorded
+at this review checkpoint; the replication code is now public at v0.1.2. The exact dataset release commit and download verification are recorded
 in [RELEASE_SELECTION.json](RELEASE_SELECTION.json).

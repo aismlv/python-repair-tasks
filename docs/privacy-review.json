@@ -1741,6 +1741,6 @@
     }
   ],
   "limits": "Pattern scan and source-context review; no claim of a formal security audit. Inert historical paths are intentionally preserved for provenance and are not a build dependency.",
-  "current_candidate": "dist/release-v15",
-  "update_method": "Only introduction/reference card wording and README checksum changed. Task tables, archive bytes and exact-member accepted privacy findings remain unchanged."
+  "current_candidate": "dist/release-v16",
+  "update_method": "Public-release card text and README checksum only. Task tables, asset archive and accepted exact-member privacy findings are unchanged."
 }

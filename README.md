@@ -5,6 +5,8 @@ GitHub pull requests. This repository is the replication code for a Hugging Face
 dataset release. It also supports mining new tasks without competition software,
 model weights, Kaggle credentials or organizer wheels.
 
+**Dataset:** [Python Repair Tasks v0.1.2 on Hugging Face](https://huggingface.co/datasets/aismlv/python-repair-tasks).
+
 Mining preserves the original title and body. Tasks contain a pinned base commit,
 reference source patch, hidden-test verifier, dependency recipes and qualification
 evidence. Bug fixes, features, compatibility changes and async code are supported.
@@ -19,7 +21,7 @@ Its reference patch comes from a merged PR; its executable tests determine
 whether a proposed change solves the task. The reference is one known solution,
 not a requirement that the agent reproduce the same diff.
 
-The planned HF release supplies these pieces:
+The HF release supplies these pieces:
 
 | Artifact | Contents and use |
 | --- | --- |
@@ -158,8 +160,8 @@ uv run ruff format --check .
 uv run pytest -q
 ```
 
-The private review dataset is [aismlv/python-repair-tasks](https://huggingface.co/datasets/aismlv/python-repair-tasks).
-Authenticate with HF and load the reviewed revision:
+The public dataset is [aismlv/python-repair-tasks](https://huggingface.co/datasets/aismlv/python-repair-tasks).
+Load version `v0.1.2` without an HF account or token:
 
 ```python
 from datasets import load_dataset
@@ -168,15 +170,13 @@ inputs = load_dataset(
     "aismlv/python-repair-tasks",
     "agent_inputs",
     split="train",
-    revision="fbc1782b39246c6353c324ead29bfbb27a26913d",
-    token=True,
+    revision="v0.1.2",
 )
 full = load_dataset(
     "aismlv/python-repair-tasks",
     "full",
     split="train",
-    revision="fbc1782b39246c6353c324ead29bfbb27a26913d",
-    token=True,
+    revision="v0.1.2",
 )
 ```
 
@@ -340,17 +340,17 @@ recovery, patch grading, successful new-task mining and limits.
 describe the exact candidate. Recompute statistics without executing task code:
 
 ```bash
-uv run python scripts/repair_tasks/dataset_stats.py --folder dist/release-v15
+uv run python scripts/repair_tasks/dataset_stats.py --folder dist/release-v16
 ```
 
-The replication code is public at **v0.1.2**. The
-[HF dataset](https://huggingface.co/datasets/aismlv/python-repair-tasks) remains
-private for review; its uploaded revision passed exact inventory and download-hash
-verification. [Independent Astra review](docs/ASTRA_REVIEW.md) records the applied
-fixes; the current tooling suite has **218 passing tests**. The reviewed dataset
-candidate is `dist/release-v15`; earlier candidates and raw results are retained
-privately. See [publication instructions](docs/PUBLISHING.md) for the separate
-dataset-release process. Automatic private checkpoints and Kaggle archiving remain
+The replication code and
+[HF dataset](https://huggingface.co/datasets/aismlv/python-repair-tasks/tree/v0.1.2)
+are public at **v0.1.2**. The dataset passed exact inventory and download-hash
+verification and loads without authentication. [Independent Astra review](docs/ASTRA_REVIEW.md) records the applied
+fixes; the current tooling suite has **218 passing tests**. The released dataset
+candidate is `dist/release-v16`; earlier candidates and raw results are retained
+privately. See [publication instructions](docs/PUBLISHING.md) for release verification
+and future dataset publication. Automatic private checkpoints and Kaggle archiving remain
 suspended for this dataset project.
 
 ## Development checks and CI

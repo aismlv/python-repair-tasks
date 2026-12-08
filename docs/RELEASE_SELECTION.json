@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "candidate": "dist/release-v15",
+  "candidate": "dist/release-v16",
   "version": "0.1.2",
   "planned_code_tag": "v0.1.2",
   "tested_tooling_commit": "afe12c494db5782a2ca4ba19ab4a49b15e3f0b08",
@@ -31,7 +31,7 @@
     },
     "verified": true
   },
-  "release_checksums_sha256": "aef82c1d72672df99d396b07d763391fb7de304080305a0db2678a634e912095",
+  "release_checksums_sha256": "00479830f663cf2a946f0027e3f8f507f167d94d4142f3618e221c248daaffc3",
   "archive_sha256": "e1ac63ec980a13d82f157d71462093ac7d6d33a10f81cc69e1347fb5da12a053",
   "manifest_sha256": "a9875f2fb4fa98ebe1eb93a46a52f84ff5b83ff341db86cd89beca2bffab1e64",
   "qualification_index_sha256": "b3926fd07e4816d39d2ff4d28d6fc6bf2eea84df9a623408f06604059fc3f310",
@@ -76,7 +76,7 @@
   "privacy": {
     "reviewed_exact_findings": 285,
     "unreviewed": 0,
-    "policy_sha256": "25de17ba0dba4579584227a62d8da5afbfe52dc5b340062231e74d386e691e23"
+    "policy_sha256": "c05751ed095edc65782fa97daea83ba2b6e72261dc2a5d0a0000e14691a007d6"
   },
   "validation": {
     "tooling_tests": 218,
@@ -89,45 +89,55 @@
     "novel_task_added_to_release": false,
     "astra_review": "docs/ASTRA_REVIEW.md",
     "qualification_settings_sha256": "de736a1c5e966f5b253ec4aeb963cd974ca57d5e27a99193cef01d19b3130b36",
-    "remote_hf_loading_sha256": "1f5509ddfc27d3c045e301ace26f253ad4072749936ec4bbb400ea32831afa04",
+    "remote_hf_loading_sha256": "c6c02f4921fdd79153a2e618ff280e5db3b795da51600bcf07503c6aa4e2093c",
     "naming_preflight_sha256": "4e7143c429621d4876fdac9f62a7b48fcb4823d1aa9fa13f3361f74e6631d637",
-    "selection_card_preflight_sha256": "fb4f093e84afe1407e3b50e74205e432b89537db07fee3898cb7570ca2e8e647"
+    "selection_card_preflight_sha256": "fb4f093e84afe1407e3b50e74205e432b89537db07fee3898cb7570ca2e8e647",
+    "public_dataset_preflight_sha256": "b04d4ad2a04ecaff7618d174484d9652f7cde38b264bb8351d652dd2fd6f99bc"
   },
   "publication": {
-    "state": "private_review",
+    "state": "public",
     "hf_created": true,
     "hf_auth_configured": true,
     "hf_dataset_id": "aismlv/python-repair-tasks",
-    "hf_private": true,
-    "revision": "fbc1782b39246c6353c324ead29bfbb27a26913d",
+    "hf_private": false,
+    "revision": "57ad9e92cd5a54e89215cde39239c23d81865cab",
     "download_verified": true,
     "remote_inventory_verified": true,
     "files": 21,
     "dataset_url": "https://huggingface.co/datasets/aismlv/python-repair-tasks",
-    "revision_url": "https://huggingface.co/datasets/aismlv/python-repair-tasks/tree/fbc1782b39246c6353c324ead29bfbb27a26913d",
-    "receipt_sha256": "a0156fe19e73a30b010e607b2cfc6e140d0653b0c943d2252e30ec6f1f453edc",
+    "revision_url": "https://huggingface.co/datasets/aismlv/python-repair-tasks/tree/57ad9e92cd5a54e89215cde39239c23d81865cab",
+    "receipt_sha256": "79276aded10dd83bd029378f0d08dac9dbb3527e298a13fdcb4394576a61c998",
     "github_repository": "aismlv/python-repair-tasks",
     "github_visibility": "PUBLIC",
-    "review_status": "awaiting_user_review",
+    "review_status": "public_release_authorized",
     "commands": "docs/PUBLISHING.md",
-    "data_revision": "1d748838f39866b917da964cca6831e7cc40b2ce",
+    "data_revision": "57ad9e92cd5a54e89215cde39239c23d81865cab",
     "configurations": [
       "full",
       "agent_inputs"
     ],
     "default_configuration": "full",
     "split": "train",
-    "code_release_ref": "v0.1.2"
+    "code_release_ref": "v0.1.2",
+    "hf_public": true,
+    "tag": "v0.1.2",
+    "tag_url": "https://huggingface.co/datasets/aismlv/python-repair-tasks/tree/v0.1.2",
+    "commit_count": 1,
+    "anonymous_download_verified": true,
+    "anonymous_loading_verified": true,
+    "source_data_revision_before_squash": "1d748838f39866b917da964cca6831e7cc40b2ce"
   },
   "automatic_archiving": false,
-  "previous_candidate": "dist/release-v14",
+  "previous_candidate": "dist/release-v15",
   "scope": "Exact tested AMD64 task assets, portable recipes, fresh control/isolation/image-copy evidence, licensing and disclosed semantic sample; all earlier results/candidates preserved.",
   "ready_for_private_review": true,
-  "public_release_authorized": false,
+  "public_release_authorized": true,
   "remote_hf_loading": {
     "repo_id": "aismlv/python-repair-tasks",
-    "revision": "bd8c7c99c9429b5c5dc270fa0bb1880a549c7f2d",
-    "private": true,
+    "revision": "57ad9e92cd5a54e89215cde39239c23d81865cab",
+    "requested_revision": "v0.1.2",
+    "private": false,
+    "token": false,
     "configurations": [
       "full",
       "agent_inputs"
@@ -140,12 +150,12 @@
         "train"
       ]
     },
-    "default_configuration": "full",
-    "default_matches_explicit_full": true,
     "rows": {
       "full": 1513,
       "agent_inputs": 1513
     },
+    "default_configuration": "full",
+    "default_matches_explicit_full": true,
     "agent_input_columns": [
       "instance_id",
       "repo",
@@ -171,7 +181,7 @@
       "verified": true
     },
     "tests": 218,
-    "scope": "Simplify introduction to replication-repo link; retain Repo2RLEnv version, pinned revision and runtime link in references."
+    "scope": "Public v0.1.2 loading examples without authentication; all task tables, asset archive and HF configuration metadata unchanged."
   },
   "engineering": {
     "ruff": "0.17.6",
@@ -217,5 +227,15 @@
     "ref": "v0.1.2",
     "history": "Single root commit; pre-release history backed up privately and earlier tags retired. Historical commit hashes elsewhere identify prior private validation snapshots.",
     "hf_dataset_public": false
+  },
+  "public_dataset_release": {
+    "date": "2026-12-08",
+    "version": "v0.1.2",
+    "revision": "57ad9e92cd5a54e89215cde39239c23d81865cab",
+    "commit_count": 1,
+    "history": "Private development commits squashed into one public root; prior snapshots and commit metadata retained privately.",
+    "download_verified_without_token": true,
+    "both_views_load_without_token": true,
+    "task_payload_unchanged": true
   }
 }

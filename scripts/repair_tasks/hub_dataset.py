@@ -658,13 +658,13 @@ patch, targeted tests and Docker build recipes.
 from datasets import load_dataset
 
 dataset_id = "aismlv/python-repair-tasks"
-inputs = load_dataset(dataset_id, "agent_inputs", split="train", token=True)
-full = load_dataset(dataset_id, "full", split="train", token=True)
+inputs = load_dataset(dataset_id, "agent_inputs", split="train", revision="v0.1.2")
+full = load_dataset(dataset_id, "full", split="train", revision="v0.1.2")
 ```
 
 `full` is the default configuration; its name can be omitted. Both views contain
-all {count:,} tasks in a single `train` split. The dataset is currently private;
-authenticate with HF before loading it.
+all {count:,} tasks in a single `train` split. Version **v0.1.2** is public;
+no HF account or token is required to load it.
 During evaluation, give agents only the input view and clean checkout. Keep
 reference patches, hidden tests and verifier assets in the evaluator.
 
