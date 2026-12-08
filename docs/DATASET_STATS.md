@@ -1,6 +1,6 @@
 # Dataset statistics — 8 December 2026
 
-Computed from the exact `dist/release-v15` candidate. [Machine-readable statistics](dataset-stats.json)
+Computed from the exact `dist/release-v16` candidate. [Machine-readable statistics](dataset-stats.json)
 retain full repository counts and distributions; [selection](RELEASE_SELECTION.json)
 binds the release hashes.
 

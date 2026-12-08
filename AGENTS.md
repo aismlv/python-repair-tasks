@@ -13,7 +13,7 @@ Use uv sync --locked and uv run; do not install globally. Keep mining and evalua
   logs, controls, hashes and failed/interrupted attempts. Archive only when the
   user explicitly requests it again; retain existing backups.
 - This exception does not apply to unrelated competition work. Keep the repository
-  public as authorized; keep the HF dataset private until separately authorized.
+  and HF dataset public as authorized. Preserve versioned release tags.
 
 - The initial release applies `docs/release-exclusions.json` (13 task exclusions:
   two Flask tree-warning tasks and 11 semantic-review failures). Require the
@@ -35,5 +35,5 @@ Use uv sync --locked and uv run; do not install globally. Keep mining and evalua
   weaken protection or rewrite release tags without explicit authorization.
 - GitHub Actions uses read-only workflow permissions and cannot approve PRs.
   First-time fork contributors need maintainer approval to run workflows.
-- The replication repository is public; the HF dataset remains private until
-  the user separately authorizes its release.
+- The replication repository and HF dataset are public. Use versioned dataset
+  revisions in examples and preserve published release tags.

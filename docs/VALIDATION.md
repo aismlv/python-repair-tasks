@@ -1,9 +1,10 @@
 # Release validation — 8 December 2026
 
-The prepared candidate `dist/release-v11` contains **1,513 tasks, 34 repositories,
+The released candidate `dist/release-v16` contains **1,513 tasks, 34 repositories,
 1,212 repair families and 1,224 pinned repository/base pairs**. The exact release
 hashes and final preflight are recorded in [RELEASE_SELECTION.json](RELEASE_SELECTION.json).
-Original results and all earlier candidates remain unchanged.
+Original results and all earlier candidates remain unchanged. Historical private HF
+revisions below were retired by the public v0.1.2 squash; use the release tag.
 
 | Check | Coverage and result |
 | --- | --- |
@@ -116,3 +117,21 @@ including for admins; force pushes and deletion are blocked. Reviewer approvals
 remain zero for the sole maintainer. Repository merge settings permit squash only.
 The HF dataset remains private at its verified revision; code publication adds no
 new task grading or portability claim.
+
+
+## Public dataset v0.1.2 — 8 December 2026
+
+The user authorized dataset publication and squashing its private development
+history. The public HF repository has one commit named `v0.1.2`,
+`57ad9e92cd5a54e89215cde39239c23d81865cab`, and tag `v0.1.2` resolves to it.
+The annotated tag's object ID differs from the commit ID; resolution is checked
+through the tag revision rather than by comparing the tag object's SHA.
+
+Release-v16 changes only public card wording and its checksum relative to v15.
+Task tables, asset archive and configuration metadata are unchanged. The full
+local privacy/integrity audit verifies 1,513 records and 28,621 archive members.
+All 21 public files download with matching hashes without authentication; both
+views load 1,513 rows using `token=False`, with `full` still the default. There is
+no access gate. Ruff and all 218 tooling tests pass; no new task grading or model
+work was performed. The replication README links the dataset and uses the public
+release tag in its loading examples.

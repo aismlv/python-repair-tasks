@@ -1,41 +1,40 @@
-# Publication and dataset review
+# Publication and release maintenance
 
-The reviewed candidate is `dist/release-v15`, version 0.1.2. Its hashes, private HF
-revision and verification receipt are in [RELEASE_SELECTION.json](RELEASE_SELECTION.json).
-The replication repository is public at `v0.1.2`; the HF dataset remains private.
-Earlier candidates and raw evidence are retained privately. Automatic Kaggle archiving is
-suspended; the private review dataset was explicitly requested by the user.
+The public dataset is [Python Repair Tasks v0.1.2](https://huggingface.co/datasets/aismlv/python-repair-tasks/tree/v0.1.2).
+It contains 1,513 tasks from 34 repositories. The full and agent-input views load
+without an HF account or token; pin `revision="v0.1.2"` for reproducibility.
+The code repository is also public. Dataset and code use separate Git histories
+and separate `v0.1.2` tags.
 
-The private review dataset already exists. The following upload command is for a
-**new destination**; the publisher will not adopt an existing namesake. Card-only
-edits update README and its checksum atomically against the current parent commit,
-then verify the exact remote revision.
+The released local candidate is `dist/release-v16`. Exact hashes, public HF
+revision and verification are in [RELEASE_SELECTION.json](RELEASE_SELECTION.json).
+Before publication, the user authorized squashing the private dataset history
+into one `v0.1.2` commit and tag. All release files were verified again after the
+squash and downloaded without authentication. Earlier snapshots, raw evidence
+and private development metadata remain local; automatic Kaggle archiving is
+still suspended for this project.
 
-For a new destination, from the reviewed code checkout:
+## Future dataset releases
+
+Prepare a new immutable candidate and version rather than changing published
+release tags. Keep original evidence and compare all changed payload files.
+Run the local integrity/privacy/HF-loading audit before publication:
 
 ```bash
 uv sync --locked --extra hub
 uv run pytest -q
 HF_HUB_OFFLINE=1 uv run --extra hub python scripts/repair_tasks/release_preflight.py \
-  --folder dist/release-v15 --privacy-review docs/privacy-review.json \
-  --load-hf --out results/private-review-preflight.json
-uv run python scripts/repair_tasks/hub_dataset.py publish \
-  --folder dist/release-v15 --repo-id <namespace>/<new-dataset> --private
+  --folder <new-candidate> --privacy-review docs/privacy-review.json \
+  --load-hf --out results/release-preflight.json
 ```
 
-The uploader creates only the requested visibility, uploads the exact verified
-file inventory and verifies downloads at the exact commit. Pending state and
-receipts live beside the candidate as `release-v11-hub-pending.json` and
-`release-v11-hub-receipt.json`. After interruption, inspect that state before using
-`--resume` for the identical candidate and visibility. A lost create response
-without a bound creation receipt requires inspection; a namesake is never
-silently adopted. Remote visibility mismatches are refused.
-
-The user reviews the private dataset before its public release. The replication
-repository was authorized for public release separately. Neither public code nor
-the `v0.1.2` tag changes dataset visibility. The uploader never changes the
-visibility of an existing destination; promoting the current private dataset
-requires a separate explicit instruction.
+The publisher creates a **new destination** only; it refuses to adopt an existing
+namesake. Use `publish --private` or `publish --public` explicitly for new
+destinations. It binds visibility and exact uploaded files in its receipt, then
+downloads and verifies the exact commit. Existing-destination changes require an
+explicitly scoped update, an expected parent commit and a fresh remote receipt.
+The uploader never changes an existing repository's visibility. Do not squash
+public history or move published tags without explicit authorization.
 
 ## Public code maintenance
 
